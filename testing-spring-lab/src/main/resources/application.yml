@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: testing-spring-lab
+  # No datasource URL: Spring Boot starts an embedded H2 database.
+  # The Testcontainers test replaces it with PostgreSQL through @ServiceConnection.
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: create-drop
+
+server:
+  address: 127.0.0.1
+  port: 8081
