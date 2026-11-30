@@ -5,6 +5,7 @@ import java.util.Locale;
 import java.util.Map;
 import kz.iitu.springlab.catalog.BookNotFoundException;
 import kz.iitu.springlab.service.DuplicateTitleException;
+import kz.iitu.springlab.shelf.ShelfNotFoundException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.context.MessageSource;
@@ -37,6 +38,15 @@ public class ApiExceptionHandler extends ResponseEntityExceptionHandler {
                 HttpStatus.NOT_FOUND, exception.getMessage());
         problem.setType(URI.create("https://api.iitu.kz/errors/book-not-found"));
         problem.setTitle("Book not found");
+        return problem;
+    }
+
+    @ExceptionHandler(ShelfNotFoundException.class)
+    public ProblemDetail handleShelfNotFound(ShelfNotFoundException exception) {
+        ProblemDetail problem = ProblemDetail.forStatusAndDetail(
+                HttpStatus.NOT_FOUND, exception.getMessage());
+        problem.setType(URI.create("https://api.iitu.kz/errors/shelf-not-found"));
+        problem.setTitle("Shelf not found");
         return problem;
     }
 

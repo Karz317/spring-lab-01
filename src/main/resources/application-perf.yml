@@ -1,0 +1,21 @@
+# lab13 task 4: a deliberately small Tomcat pool so the ceiling is easy to see.
+# Variant 12: 300 ms delay, 20 threads, concurrency 100.
+# Little's law ceiling with platform threads: 20 threads / 0.3 s = 66.7 req/s.
+server:
+  tomcat:
+    threads:
+      max: 20
+
+spring:
+  threads:
+    virtual:
+      # second run: start with --spring.threads.virtual.enabled=true (or set true here and restart)
+      enabled: false
+
+app:
+  slow:
+    delay-ms: 300
+
+logging:
+  level:
+    kz.iitu: WARN

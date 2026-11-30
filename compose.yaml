@@ -10,5 +10,11 @@ services:
     volumes:
       - lab10-pg-data:/var/lib/postgresql/data
 
+  # lab13 (variant 12): Redis as the cache store
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "127.0.0.1:6379:6379"
+
 volumes:
   lab10-pg-data:
