@@ -1,0 +1,71 @@
+lab13 run 2026-11-30T23:25:46.3294548+05:00
+[23:25:46] repo: C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01
+[23:25:51]   openjdk version "25.0.2" 2026-01-20 LTS
+[23:25:51]   OpenJDK Runtime Environment Temurin-25.0.2+10 (build 25.0.2+10-LTS)
+[23:25:51]   OpenJDK 64-Bit Server VM Temurin-25.0.2+10 (build 25.0.2+10-LTS, mixed mode, sharing)
+[23:25:51]   Apache Maven 3.9.16 (2bdd9fddda4b155ebf8000e807eb73fd829a51d5)
+[23:25:51]   Maven home: C:\apache-maven-3.9.16
+[23:25:51]   Java version: 25.0.2, vendor: Eclipse Adoptium, runtime: C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot
+[23:25:51]   Default locale: ru_RU, platform encoding: UTF-8
+[23:25:51]   OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
+[23:25:51]   docker 
+[23:25:51]   failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.
+[23:25:51]   CPU: AMD Ryzen 5 6600H with Radeon Graphics         ; cores 6; logical 12
+[23:25:51]   RAM GB: 15.2
+[23:25:51] Docker engine is not available: using the portable PostgreSQL in ..\pg and an in-memory cache
+[23:25:51] PostgreSQL (portable, port 15432) running: True
+[23:25:51] build: reactive-demo
+[23:26:03]   reactive-demo exit code 0
+[23:26:03] build: lab12 testing-spring-lab (Testcontainers needs Docker)
+[23:26:19]   testing-spring-lab exit code 0
+[23:26:19]   build-catalogue.log : [INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.64 s -- in kz.iitu.springlab.BookApiRestTestClientTests
+[23:26:19]   build-catalogue.log : [INFO] Tests run: 26, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.450 s -- in kz.iitu.springlab.BookWorkflowTests
+[23:26:19]   build-catalogue.log : [INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in kz.iitu.springlab.NoDigitsValidatorTests
+[23:26:19]   build-catalogue.log : [INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.595 s -- in kz.iitu.springlab.SecurityIntegrationTests
+[23:26:19]   build-catalogue.log : [INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.145 s -- in kz.iitu.springlab.ShelfApiSecurityTests
+[23:26:19]   build-catalogue.log : [INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.169 s -- in kz.iitu.springlab.ShelfCacheTests
+[23:26:19]   build-catalogue.log : [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in kz.iitu.springlab.SpringLab01ApplicationTests
+[23:26:19]   build-catalogue.log : [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.222 s -- in kz.iitu.springlab.StockAlertAsyncTests
+[23:26:19]   build-catalogue.log : [INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 s -- in kz.iitu.springlab.Variant12SecurityTests
+[23:26:19]   build-catalogue.log : [INFO] Tests run: 56, Failures: 0, Errors: 0, Skipped: 0
+[23:26:19]   build-catalogue.log : [INFO] BUILD SUCCESS
+[23:26:19]   build-reactive-demo.log : [INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.766 s -- in kz.iitu.reactivedemo.SlowReactiveControllerTests
+[23:26:19]   build-reactive-demo.log : [INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[23:26:19]   build-reactive-demo.log : [INFO] BUILD SUCCESS
+[23:26:19]   build-lab12.log : [INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.089 s -- in Task API over real HTTP (RestTestClient, running server)
+[23:26:19]   build-lab12.log : [WARNING] Tests run: 2, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 0.001 s -- in Task persistence with PostgreSQL (Testcontainers)
+[23:26:19]   build-lab12.log : [INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.676 s -- in TaskRepository persistence slice (@DataJpaTest)
+[23:26:19]   build-lab12.log : [INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.191 s -- in create
+[23:26:19]   build-lab12.log : [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in delete
+[23:26:19]   build-lab12.log : [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in search
+[23:26:19]   build-lab12.log : [INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 s -- in list (pagination and sorting)
+[23:26:19]   build-lab12.log : [INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in updateCompleted
+[23:26:19]   build-lab12.log : [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in findById
+[23:26:19]   build-lab12.log : [INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.295 s -- in TaskService unit tests (JUnit 5 + Mockito)
+[23:26:19]   build-lab12.log : [INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.505 s -- in TaskController web slice (@WebMvcTest + MockMvc)
+[23:26:19]   build-lab12.log : [INFO] Tests run: 51, Failures: 0, Errors: 0, Skipped: 2
+[23:26:19]   build-lab12.log : [INFO] BUILD SUCCESS
+[23:26:20] oha: oha 1.17.0
+
+[23:26:20] start reactive : java -jar reactive-demo\target\reactive-demo-0.0.1-SNAPSHOT.jar
+[23:26:23] reactive-demo info: {"reactorNettyIoWorkerCount":"default = max(availableProcessors, 4) = 12","availableProcessors":12,"boundedElasticQueueCap":100000,"boundedElasticThreadCap":120}
+
+[23:26:24]   warm-up webflux-delay
+[23:26:27]   measure webflux-delay : oha -n 2000 -c 100 http://127.0.0.1:8081/slow
+[23:26:33]     Success rate:	100.00%
+[23:26:33]     Requests/sec:	328.7947
+[23:26:33]     50.00% in 302.5375 ms
+[23:26:33]     99.00% in 321.9294 ms
+[23:26:33]   warm-up webflux-blocking
+[23:26:46]   measure webflux-blocking : oha -n 2000 -c 100 http://127.0.0.1:8081/blocking
+[23:27:37]     Success rate:	100.00%
+[23:27:37]     Requests/sec:	39.5143
+[23:27:37]     50.00% in 2.4095 sec
+[23:27:37]     99.00% in 6.0291 sec
+[23:27:37]   warm-up webflux-bounded-elastic
+[23:27:40]   measure webflux-bounded-elastic : oha -n 2000 -c 100 http://127.0.0.1:8081/blocking-fixed
+[23:27:46]     Success rate:	100.00%
+[23:27:46]     Requests/sec:	330.8986
+[23:27:46]     50.00% in 301.1518 ms
+[23:27:46]     99.00% in 309.6151 ms
+[23:27:48] all done - results are in docs\lab13\raw

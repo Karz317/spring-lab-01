@@ -1,0 +1,101 @@
+lab13 run 2026-11-30T23:19:46.9184105+05:00
+[23:19:46] repo: C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01
+[23:19:48]   openjdk version "25.0.2" 2026-01-20 LTS
+[23:19:48]   OpenJDK Runtime Environment Temurin-25.0.2+10 (build 25.0.2+10-LTS)
+[23:19:48]   OpenJDK 64-Bit Server VM Temurin-25.0.2+10 (build 25.0.2+10-LTS, mixed mode, sharing)
+[23:19:48]   Apache Maven 3.9.16 (2bdd9fddda4b155ebf8000e807eb73fd829a51d5)
+[23:19:48]   Maven home: C:\apache-maven-3.9.16
+[23:19:48]   Java version: 25.0.2, vendor: Eclipse Adoptium, runtime: C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot
+[23:19:48]   Default locale: ru_RU, platform encoding: UTF-8
+[23:19:48]   OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
+[23:19:48]   docker 
+[23:19:48]   failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.
+[23:19:48]   CPU: AMD Ryzen 5 6600H with Radeon Graphics         ; cores 6; logical 12
+[23:19:48]   RAM GB: 15.2
+[23:19:49] Docker engine is not available: using the portable PostgreSQL in ..\pg and an in-memory cache
+[23:19:49] PostgreSQL (portable, port 15432) running: True
+[23:19:49] build: catalogue (mvn clean verify)
+[23:20:18]   catalogue exit code 0
+[23:20:18] build: reactive-demo
+[23:20:31]   reactive-demo exit code 1
+[23:20:31] build: lab12 testing-spring-lab (Testcontainers needs Docker)
+[23:20:51]   testing-spring-lab exit code 1
+[23:20:51]   build-catalogue.log : [INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.64 s -- in kz.iitu.springlab.BookApiRestTestClientTests
+[23:20:51]   build-catalogue.log : [INFO] Tests run: 26, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.450 s -- in kz.iitu.springlab.BookWorkflowTests
+[23:20:51]   build-catalogue.log : [INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in kz.iitu.springlab.NoDigitsValidatorTests
+[23:20:51]   build-catalogue.log : [INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.595 s -- in kz.iitu.springlab.SecurityIntegrationTests
+[23:20:51]   build-catalogue.log : [INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.145 s -- in kz.iitu.springlab.ShelfApiSecurityTests
+[23:20:51]   build-catalogue.log : [INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.169 s -- in kz.iitu.springlab.ShelfCacheTests
+[23:20:51]   build-catalogue.log : [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in kz.iitu.springlab.SpringLab01ApplicationTests
+[23:20:51]   build-catalogue.log : [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.222 s -- in kz.iitu.springlab.StockAlertAsyncTests
+[23:20:51]   build-catalogue.log : [INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 s -- in kz.iitu.springlab.Variant12SecurityTests
+[23:20:51]   build-catalogue.log : [INFO] Tests run: 56, Failures: 0, Errors: 0, Skipped: 0
+[23:20:51]   build-catalogue.log : [INFO] BUILD SUCCESS
+[23:20:51]   build-reactive-demo.log : [ERROR] Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 2.747 s <<< FAILURE! -- in kz.iitu.reactivedemo.SlowReactiveControllerTests
+[23:20:51]   build-reactive-demo.log : [ERROR] kz.iitu.reactivedemo.SlowReactiveControllerTests.blockingRunsOnTheNettyEventLoop -- Time elapsed: 0.034 s <<< FAILURE!
+[23:20:51]   build-reactive-demo.log : [ERROR] Failures: 
+[23:20:51]   build-reactive-demo.log : [ERROR]   SlowReactiveControllerTests.blockingRunsOnTheNettyEventLoop:35 JSON path "$.thread"
+[23:20:51]   build-reactive-demo.log : [ERROR] Tests run: 3, Failures: 1, Errors: 0, Skipped: 0
+[23:20:51]   build-reactive-demo.log : [INFO] BUILD FAILURE
+[23:20:51]   build-reactive-demo.log : [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.6:test (default-test) on project reactive-demo: There are test failures.
+[23:20:51]   build-reactive-demo.log : [ERROR] 
+[23:20:51]   build-reactive-demo.log : [ERROR] See C:\Users\?????\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\reactive-demo\target\surefire-reports for the individual test results.
+[23:20:51]   build-reactive-demo.log : [ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[23:20:51]   build-reactive-demo.log : [ERROR] -> [Help 1]
+[23:20:51]   build-reactive-demo.log : [ERROR] 
+[23:20:51]   build-reactive-demo.log : [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[23:20:51]   build-reactive-demo.log : [ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[23:20:51]   build-reactive-demo.log : [ERROR] 
+[23:20:51]   build-lab12.log : [INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+[23:20:51]   build-lab12.log : [INFO] BUILD FAILURE
+[23:20:51]   build-lab12.log : [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.6:test (default-test) on project testing-spring-lab: 
+[23:20:51]   build-lab12.log : [ERROR] 
+[23:20:51]   build-lab12.log : [ERROR] See C:\Users\?????\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\testing-spring-lab\target\surefire-reports for the individual test results.
+[23:20:51]   build-lab12.log : [ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[23:20:51]   build-lab12.log : [ERROR] The forked VM terminated without properly saying goodbye. VM crash or System.exit called?
+[23:20:51]   build-lab12.log : [ERROR] Command was cmd.exe /X /C ""C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin\java" -javaagent:C:\\Users\\?????\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.14\\org.jacoco.agent-0.8.14-runtime.jar=destfile=C:\\Users\\?????\\Documents\\Codex\\2026-11-10\\new-chat\\work\\spring-lab-01\\testing-spring-lab\\target\\jacoco.exec -javaagent:C:\Users\?????\.m2\repository\org\mockito\mockito-core\5.23.0\mockito-core-5.23.0.jar -Xshare:off -jar C:\Users\?????\AppData\Local\Temp\surefire10828872096859206457\surefirebooter-20261130232051133_3.jar C:\Users\?????\AppData\Local\Temp\surefire10828872096859206457 2026-11-30T23-20-51_013-jvmRun1 surefire-20261130232051133_1tmp surefire_0-20261130232051133_2tmp"
+[23:20:51]   build-lab12.log : [ERROR] Error occurred in starting fork, check output in log
+[23:20:51]   build-lab12.log : [ERROR] Process Exit Code: 1
+[23:20:51]   build-lab12.log : [ERROR] org.apache.maven.surefire.booter.SurefireBooterForkException: The forked VM terminated without properly saying goodbye. VM crash or System.exit called?
+[23:20:51]   build-lab12.log : [ERROR] Command was cmd.exe /X /C ""C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin\java" -javaagent:C:\\Users\\?????\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.14\\org.jacoco.agent-0.8.14-runtime.jar=destfile=C:\\Users\\?????\\Documents\\Codex\\2026-11-10\\new-chat\\work\\spring-lab-01\\testing-spring-lab\\target\\jacoco.exec -javaagent:C:\Users\?????\.m2\repository\org\mockito\mockito-core\5.23.0\mockito-core-5.23.0.jar -Xshare:off -jar C:\Users\?????\AppData\Local\Temp\surefire10828872096859206457\surefirebooter-20261130232051133_3.jar C:\Users\?????\AppData\Local\Temp\surefire10828872096859206457 2026-11-30T23-20-51_013-jvmRun1 surefire-20261130232051133_1tmp surefire_0-20261130232051133_2tmp"
+[23:20:51]   build-lab12.log : [ERROR] Error occurred in starting fork, check output in log
+[23:20:51]   build-lab12.log : [ERROR] Process Exit Code: 1
+[23:20:51]   build-lab12.log : [ERROR] 	at org.apache.maven.plugin.surefire.booterclient.ForkStarter.fork(ForkStarter.java:643)
+[23:20:51] downloading oha (load generator) from github.com/hatoo/oha
+[23:20:56] oha: oha 1.17.0
+
+[23:20:56] task 4 ceiling (Little): 20 threads / 0.300 s = 66.7 req/s; latency at c=100 ~ 100/66.7 = 1.5 s
+[23:20:56] start perf-platform : java -jar target\spring-lab-01-0.0.1-SNAPSHOT.jar --spring.profiles.active=perf --spring.cache.type=simple --management.health.redis.enabled=false
+[23:21:07]   warm-up mvc-platform
+[23:21:14]   measure mvc-platform : oha -n 2000 -c 100 http://127.0.0.1:8080/api/slow
+[23:21:45]     Success rate:	100.00%
+[23:21:45]     Requests/sec:	66.1763
+[23:21:45]     50.00% in 1.8098 sec
+[23:21:45]     99.00% in 2.1288 sec
+[23:21:47] start perf-virtual : java -jar target\spring-lab-01-0.0.1-SNAPSHOT.jar --spring.profiles.active=perf --spring.threads.virtual.enabled=true --spring.cache.type=simple --management.health.redis.enabled=false
+[23:21:57]   warm-up mvc-virtual
+[23:22:01]   measure mvc-virtual : oha -n 2000 -c 100 http://127.0.0.1:8080/api/slow
+[23:22:07]     Success rate:	100.00%
+[23:22:07]     Requests/sec:	328.1692
+[23:22:07]     50.00% in 303.0146 ms
+[23:22:07]     99.00% in 322.0936 ms
+[23:22:09] start features : java -jar target\spring-lab-01-0.0.1-SNAPSHOT.jar --logging.level.org.hibernate.SQL=debug "--app.stats.cron=0/20 * * * * *" --spring.cache.type=simple --management.health.redis.enabled=false
+[23:22:19] logged in as admin: csrf token found
+[23:22:19] STEP task 1.1 first read of shelf A1 (expect cache miss + select)
+[23:22:20] STEP task 1.1 second identical read (expect no SQL)
+[23:22:20] STEP task 1.3 redis-cli KEYS and TTL
+[23:22:20] STEP task 1.3 GET /actuator/caches
+[23:22:20] STEP task 1.2 update: relocate shelf A1 (evicts)
+[23:22:21] STEP task 1.2 read after update (expect cache miss + select again)
+[23:22:22] STEP task 2 POST alert mode=proxy (curl time_total)
+[23:22:25] STEP task 2 POST alert mode=self (curl time_total)
+[23:22:30] STEP task 2 POST alert mode=proxy (curl time_total)
+[23:22:33] STEP task 2 POST alert mode=self (curl time_total)
+[23:22:38] STEP task 2 POST alert mode=proxy (curl time_total)
+[23:22:41] STEP task 2 POST alert mode=self (curl time_total)
+[23:22:46] STEP task 2 stock update that drops slot 1 below its minimum (alert must not delay the response)
+[23:22:46] STEP task 3 waiting 45 s for the scheduled job (cron 0/20 * * * * *, zone Asia/Almaty)
+[23:23:31] STEP end of walkthrough
+[23:23:33] start reactive : java -jar reactive-demo\target\reactive-demo-0.0.1-SNAPSHOT.jar
+[23:25:04] reactive-demo did not start
+[23:25:06] all done - results are in docs\lab13\raw

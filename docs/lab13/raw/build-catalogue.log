@@ -1,0 +1,388 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< kz.iitu:spring-lab-01 >------------------------
+[INFO] Building spring-lab-01 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-cache/4.1.1/spring-boot-starter-cache-4.1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-cache/4.1.1/spring-boot-starter-cache-4.1.1.pom (2.3 kB at 5.0 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-cache/4.1.1/spring-boot-cache-4.1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-cache/4.1.1/spring-boot-cache-4.1.1.pom (2.2 kB at 46 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/7.0.9/spring-context-support-7.0.9.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/7.0.9/spring-context-support-7.0.9.pom (2.4 kB at 45 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-data-redis/4.1.1/spring-boot-starter-data-redis-4.1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-data-redis/4.1.1/spring-boot-starter-data-redis-4.1.1.pom (2.5 kB at 52 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-data-redis/4.1.1/spring-boot-data-redis-4.1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-data-redis/4.1.1/spring-boot-data-redis-4.1.1.pom (3.0 kB at 56 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/lettuce/lettuce-core/7.5.2.RELEASE/lettuce-core-7.5.2.RELEASE.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/lettuce/lettuce-core/7.5.2.RELEASE/lettuce-core-7.5.2.RELEASE.pom (8.1 kB at 83 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/redis/clients/authentication/redis-authx-core/0.1.1-beta2/redis-authx-core-0.1.1-beta2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/redis/clients/authentication/redis-authx-core/0.1.1-beta2/redis-authx-core-0.1.1-beta2.pom (7.7 kB at 153 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-common/4.2.17.Final/netty-common-4.2.17.Final.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-common/4.2.17.Final/netty-common-4.2.17.Final.pom (12 kB at 211 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-parent/4.2.17.Final/netty-parent-4.2.17.Final.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-parent/4.2.17.Final/netty-parent-4.2.17.Final.pom (92 kB at 1.7 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/bouncycastle/bc-jdk18on-bom/1.84/bc-jdk18on-bom-1.84.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/bouncycastle/bc-jdk18on-bom/1.84/bc-jdk18on-bom-1.84.pom (3.1 kB at 60 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-handler/4.2.17.Final/netty-handler-4.2.17.Final.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-handler/4.2.17.Final/netty-handler-4.2.17.Final.pom (7.0 kB at 146 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-resolver/4.2.17.Final/netty-resolver-4.2.17.Final.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-resolver/4.2.17.Final/netty-resolver-4.2.17.Final.pom (2.7 kB at 59 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-buffer/4.2.17.Final/netty-buffer-4.2.17.Final.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-buffer/4.2.17.Final/netty-buffer-4.2.17.Final.pom (5.5 kB at 126 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-transport/4.2.17.Final/netty-transport-4.2.17.Final.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-transport/4.2.17.Final/netty-transport-4.2.17.Final.pom (3.4 kB at 67 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-unix-common/4.2.17.Final/netty-transport-native-unix-common-4.2.17.Final.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-unix-common/4.2.17.Final/netty-transport-native-unix-common-4.2.17.Final.pom (34 kB at 693 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-base/4.2.17.Final/netty-codec-base-4.2.17.Final.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-base/4.2.17.Final/netty-codec-base-4.2.17.Final.pom (3.6 kB at 77 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/projectreactor/reactor-core/3.8.7/reactor-core-3.8.7.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/projectreactor/reactor-core/3.8.7/reactor-core-3.8.7.pom (2.3 kB at 50 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.pom (1.1 kB at 22 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-resolver-dns/4.2.17.Final/netty-resolver-dns-4.2.17.Final.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-resolver-dns/4.2.17.Final/netty-resolver-dns-4.2.17.Final.pom (4.3 kB at 88 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-dns/4.2.17.Final/netty-codec-dns-4.2.17.Final.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-dns/4.2.17.Final/netty-codec-dns-4.2.17.Final.pom (3.8 kB at 80 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-redis/4.1.1/spring-data-redis-4.1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-redis/4.1.1/spring-data-redis-4.1.1.pom (12 kB at 198 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-bom/4.2.10.Final/netty-bom-4.2.10.Final.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-bom/4.2.10.Final/netty-bom-4.2.10.Final.pom (19 kB at 287 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-keyvalue/4.1.1/spring-data-keyvalue-4.1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-keyvalue/4.1.1/spring-data-keyvalue-4.1.1.pom (2.8 kB at 58 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-oxm/7.0.9/spring-oxm-7.0.9.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-oxm/7.0.9/spring-oxm-7.0.9.pom (2.4 kB at 45 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-netty/4.1.1/spring-boot-netty-4.1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-netty/4.1.1/spring-boot-netty-4.1.1.pom (2.2 kB at 41 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-messaging/7.0.9/spring-messaging-7.0.9.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-messaging/7.0.9/spring-messaging-7.0.9.pom (2.2 kB at 47 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-actuator/4.1.1/spring-boot-starter-actuator-4.1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-actuator/4.1.1/spring-boot-starter-actuator-4.1.1.pom (3.2 kB at 69 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-micrometer-metrics/4.1.1/spring-boot-starter-micrometer-metrics-4.1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-micrometer-metrics/4.1.1/spring-boot-starter-micrometer-metrics-4.1.1.pom (2.3 kB at 24 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-micrometer-metrics/4.1.1/spring-boot-micrometer-metrics-4.1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-micrometer-metrics/4.1.1/spring-boot-micrometer-metrics-4.1.1.pom (2.5 kB at 42 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-micrometer-observation/4.1.1/spring-boot-micrometer-observation-4.1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-micrometer-observation/4.1.1/spring-boot-micrometer-observation-4.1.1.pom (2.3 kB at 33 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-core/1.17.1/micrometer-core-1.17.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-core/1.17.1/micrometer-core-1.17.1.pom (11 kB at 181 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/hdrhistogram/HdrHistogram/2.2.2/HdrHistogram-2.2.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/hdrhistogram/HdrHistogram/2.2.2/HdrHistogram-2.2.2.pom (13 kB at 222 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator-autoconfigure/4.1.1/spring-boot-actuator-autoconfigure-4.1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator-autoconfigure/4.1.1/spring-boot-actuator-autoconfigure-4.1.1.pom (2.3 kB at 44 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator/4.1.1/spring-boot-actuator-4.1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator/4.1.1/spring-boot-actuator-4.1.1.pom (2.0 kB at 38 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-health/4.1.1/spring-boot-health-4.1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-health/4.1.1/spring-boot-health-4.1.1.pom (2.0 kB at 44 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-jakarta9/1.17.1/micrometer-jakarta9-1.17.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-jakarta9/1.17.1/micrometer-jakarta9-1.17.1.pom (4.2 kB at 62 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-cache/4.1.1/spring-boot-starter-cache-4.1.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-cache/4.1.1/spring-boot-starter-cache-4.1.1.jar (4.7 kB at 106 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-cache/4.1.1/spring-boot-cache-4.1.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/7.0.9/spring-context-support-7.0.9.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-data-redis/4.1.1/spring-boot-starter-data-redis-4.1.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-data-redis/4.1.1/spring-boot-data-redis-4.1.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/lettuce/lettuce-core/7.5.2.RELEASE/lettuce-core-7.5.2.RELEASE.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/7.0.9/spring-context-support-7.0.9.jar (178 kB at 2.1 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/redis/clients/authentication/redis-authx-core/0.1.1-beta2/redis-authx-core-0.1.1-beta2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-data-redis/4.1.1/spring-boot-starter-data-redis-4.1.1.jar (4.8 kB at 40 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-common/4.2.17.Final/netty-common-4.2.17.Final.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/redis/clients/authentication/redis-authx-core/0.1.1-beta2/redis-authx-core-0.1.1-beta2.jar (18 kB at 140 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-handler/4.2.17.Final/netty-handler-4.2.17.Final.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-cache/4.1.1/spring-boot-cache-4.1.1.jar (82 kB at 548 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-resolver/4.2.17.Final/netty-resolver-4.2.17.Final.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-data-redis/4.1.1/spring-boot-data-redis-4.1.1.jar (90 kB at 589 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-buffer/4.2.17.Final/netty-buffer-4.2.17.Final.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-resolver/4.2.17.Final/netty-resolver-4.2.17.Final.jar (33 kB at 167 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-unix-common/4.2.17.Final/netty-transport-native-unix-common-4.2.17.Final.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-handler/4.2.17.Final/netty-handler-4.2.17.Final.jar (589 kB at 2.2 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-base/4.2.17.Final/netty-codec-base-4.2.17.Final.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-unix-common/4.2.17.Final/netty-transport-native-unix-common-4.2.17.Final.jar (47 kB at 175 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-transport/4.2.17.Final/netty-transport-4.2.17.Final.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-buffer/4.2.17.Final/netty-buffer-4.2.17.Final.jar (378 kB at 1.2 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/projectreactor/reactor-core/3.8.7/reactor-core-3.8.7.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-common/4.2.17.Final/netty-common-4.2.17.Final.jar (821 kB at 2.7 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/lettuce/lettuce-core/7.5.2.RELEASE/lettuce-core-7.5.2.RELEASE.jar (2.6 MB at 8.1 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-resolver-dns/4.2.17.Final/netty-resolver-dns-4.2.17.Final.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-base/4.2.17.Final/netty-codec-base-4.2.17.Final.jar (155 kB at 439 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-dns/4.2.17.Final/netty-codec-dns-4.2.17.Final.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar (12 kB at 32 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-redis/4.1.1/spring-data-redis-4.1.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-resolver-dns/4.2.17.Final/netty-resolver-dns-4.2.17.Final.jar (174 kB at 466 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-keyvalue/4.1.1/spring-data-keyvalue-4.1.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-transport/4.2.17.Final/netty-transport-4.2.17.Final.jar (550 kB at 1.4 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-oxm/7.0.9/spring-oxm-7.0.9.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/netty/netty-codec-dns/4.2.17.Final/netty-codec-dns-4.2.17.Final.jar (71 kB at 173 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-netty/4.1.1/spring-boot-netty-4.1.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-keyvalue/4.1.1/spring-data-keyvalue-4.1.1.jar (141 kB at 316 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/projectreactor/reactor-core/3.8.7/reactor-core-3.8.7.jar (1.9 MB at 4.3 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-messaging/7.0.9/spring-messaging-7.0.9.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-actuator/4.1.1/spring-boot-starter-actuator-4.1.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-oxm/7.0.9/spring-oxm-7.0.9.jar (60 kB at 132 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-micrometer-metrics/4.1.1/spring-boot-starter-micrometer-metrics-4.1.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-netty/4.1.1/spring-boot-netty-4.1.1.jar (9.8 kB at 21 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-micrometer-metrics/4.1.1/spring-boot-micrometer-metrics-4.1.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-actuator/4.1.1/spring-boot-starter-actuator-4.1.1.jar (4.8 kB at 9.6 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-micrometer-observation/4.1.1/spring-boot-micrometer-observation-4.1.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-micrometer-metrics/4.1.1/spring-boot-starter-micrometer-metrics-4.1.1.jar (4.7 kB at 9.3 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator-autoconfigure/4.1.1/spring-boot-actuator-autoconfigure-4.1.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-messaging/7.0.9/spring-messaging-7.0.9.jar (614 kB at 1.2 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator/4.1.1/spring-boot-actuator-4.1.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-micrometer-metrics/4.1.1/spring-boot-micrometer-metrics-4.1.1.jar (248 kB at 451 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-health/4.1.1/spring-boot-health-4.1.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-micrometer-observation/4.1.1/spring-boot-micrometer-observation-4.1.1.jar (29 kB at 51 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-jakarta9/1.17.1/micrometer-jakarta9-1.17.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator-autoconfigure/4.1.1/spring-boot-actuator-autoconfigure-4.1.1.jar (141 kB at 243 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-core/1.17.1/micrometer-core-1.17.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-redis/4.1.1/spring-data-redis-4.1.1.jar (2.5 MB at 4.2 MB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/hdrhistogram/HdrHistogram/2.2.2/HdrHistogram-2.2.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator/4.1.1/spring-boot-actuator-4.1.1.jar (357 kB at 602 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-jakarta9/1.17.1/micrometer-jakarta9-1.17.1.jar (55 kB at 88 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-health/4.1.1/spring-boot-health-4.1.1.jar (155 kB at 249 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/hdrhistogram/HdrHistogram/2.2.2/HdrHistogram-2.2.2.jar (177 kB at 276 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-core/1.17.1/micrometer-core-1.17.1.jar (915 kB at 1.4 MB/s)
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ spring-lab-01 ---
+[INFO] Deleting C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\target
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ spring-lab-01 ---
+[INFO] Copying 4 resources from src\main\resources to target\classes
+[INFO] Copying 16 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ spring-lab-01 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 66 source files with javac [debug parameters release 25] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ spring-lab-01 ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ spring-lab-01 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug parameters release 25] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ spring-lab-01 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running kz.iitu.springlab.BookApiRestTestClientTests
+23:20:02.478 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [kz.iitu.springlab.BookApiRestTestClientTests]: BookApiRestTestClientTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+23:20:02.657 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.BookApiRestTestClientTests
+23:20:02.775 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [kz.iitu.springlab.BookApiRestTestClientTests]: BookApiRestTestClientTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+23:20:02.777 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.BookApiRestTestClientTests
+23:20:02.860 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-11-30T23:20:03.192+05:00  INFO 14444 --- [spring-lab] [           main] k.i.s.BookApiRestTestClientTests         : Starting BookApiRestTestClientTests using Java 25.0.2 with PID 14444 (started by ΐπησμ in C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01)
+2026-11-30T23:20:03.194+05:00  INFO 14444 --- [spring-lab] [           main] k.i.s.BookApiRestTestClientTests         : The following 1 profile is active: "test"
+2026-11-30T23:20:04.719+05:00  INFO 14444 --- [spring-lab] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-11-30T23:20:04.722+05:00  INFO 14444 --- [spring-lab] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-30T23:20:04.908+05:00  INFO 14444 --- [spring-lab] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 174 ms. Found 3 JPA repository interfaces.
+2026-11-30T23:20:06.064+05:00  INFO 14444 --- [spring-lab] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-30T23:20:06.305+05:00  INFO 14444 --- [spring-lab] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:securitylab user=SA
+2026-11-30T23:20:06.307+05:00  INFO 14444 --- [spring-lab] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-30T23:20:06.318+05:00  INFO 14444 --- [spring-lab] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:h2:mem:securitylab (H2 2.4)
+2026-11-30T23:20:06.366+05:00  WARN 14444 --- [spring-lab] [           main] o.f.c.internal.database.base.Database    : Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026-11-30T23:20:06.412+05:00  INFO 14444 --- [spring-lab] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+2026-11-30T23:20:06.415+05:00  INFO 14444 --- [spring-lab] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.031s)
+2026-11-30T23:20:06.424+05:00  INFO 14444 --- [spring-lab] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+2026-11-30T23:20:06.460+05:00  INFO 14444 --- [spring-lab] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "PUBLIC": << Empty Schema >>
+2026-11-30T23:20:06.468+05:00  INFO 14444 --- [spring-lab] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "1 - create accounts"
+2026-11-30T23:20:06.488+05:00  INFO 14444 --- [spring-lab] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "2 - add status"
+2026-11-30T23:20:06.501+05:00  INFO 14444 --- [spring-lab] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "3 - index owner name"
+2026-11-30T23:20:06.507+05:00  INFO 14444 --- [spring-lab] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "4 - create audit records"
+2026-11-30T23:20:06.514+05:00  INFO 14444 --- [spring-lab] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "5 - security"
+2026-11-30T23:20:06.531+05:00  INFO 14444 --- [spring-lab] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "6 - shelves"
+2026-11-30T23:20:06.546+05:00  INFO 14444 --- [spring-lab] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 6 migrations to schema "PUBLIC", now at version v6 (execution time 00:00.035s)
+2026-11-30T23:20:06.707+05:00  INFO 14444 --- [spring-lab] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-30T23:20:06.819+05:00  INFO 14444 --- [spring-lab] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-11-30T23:20:07.300+05:00  INFO 14444 --- [spring-lab] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-30T23:20:07.385+05:00  INFO 14444 --- [spring-lab] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:securitylab]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: SECURITYLAB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-30T23:20:08.394+05:00  INFO 14444 --- [spring-lab] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-30T23:20:08.423+05:00  INFO 14444 --- [spring-lab] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-30T23:20:08.502+05:00  INFO 14444 --- [spring-lab] [           main] k.i.springlab.lifecycle.LifecycleDemo    : LIFECYCLE >> 30.11.2026 23:20:08 1. Constructor called
+2026-11-30T23:20:08.503+05:00  INFO 14444 --- [spring-lab] [           main] k.i.springlab.lifecycle.LifecycleDemo    : LIFECYCLE >> 30.11.2026 23:20:08 2. @PostConstruct executed
+2026-11-30T23:20:08.509+05:00  INFO 14444 --- [spring-lab] [           main] k.i.springlab.notify.TitlecaseNotifier   : TITLECASE NOTIFIER >> initialized
+2026-11-30T23:20:08.630+05:00  INFO 14444 --- [spring-lab] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-30T23:20:10.168+05:00  INFO 14444 --- [spring-lab] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name databaseUserDetailsService
+2026-11-30T23:20:10.448+05:00  INFO 14444 --- [spring-lab] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-11-30T23:20:11.783+05:00  INFO 14444 --- [spring-lab] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-11-30T23:20:11.890+05:00  INFO 14444 --- [spring-lab] [           main] k.i.s.BookApiRestTestClientTests         : Started BookApiRestTestClientTests in 9.043 seconds (process running for 10.4)
+2026-11-30T23:20:11.985+05:00  INFO 14444 --- [spring-lab] [           main] k.iitu.springlab.config.ContainerReport  : Bean definitions in total: 599
+2026-11-30T23:20:11.985+05:00  INFO 14444 --- [spring-lab] [           main] k.iitu.springlab.config.ContainerReport  : Notifier implementations: [console, email, noop, titlecase]
+2026-11-30T23:20:11.985+05:00  INFO 14444 --- [spring-lab] [           main] k.iitu.springlab.config.ContainerReport  : Type of the notificationService bean: kz.iitu.springlab.notify.NotificationService
+2026-11-30T23:20:11.986+05:00  WARN 14444 --- [spring-lab] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-30T23:20:11.986+05:00  WARN 14444 --- [spring-lab] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Error opening zip file or JAR manifest missing: C:\Users\ΐπησμ\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.11\byte-buddy-agent-1.18.11.jar
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Error opening zip file or JAR manifest missing: C:\Users\ΐπησμ\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.11\byte-buddy-agent-1.18.11.jar
+2026-11-30T23:20:12.506+05:00  INFO 14444 --- [spring-lab] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-30T23:20:12.507+05:00  INFO 14444 --- [spring-lab] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-30T23:20:12.508+05:00  INFO 14444 --- [spring-lab] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-30T23:20:12.724+05:00  INFO 14444 --- [spring-lab] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-30T23:20:12.725+05:00  INFO 14444 --- [spring-lab] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-30T23:20:12.727+05:00  INFO 14444 --- [spring-lab] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-11-30T23:20:12.881+05:00  INFO 14444 --- [spring-lab] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-30T23:20:12.881+05:00  INFO 14444 --- [spring-lab] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-30T23:20:12.882+05:00  INFO 14444 --- [spring-lab] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.64 s -- in kz.iitu.springlab.BookApiRestTestClientTests
+[INFO] Running kz.iitu.springlab.BookWorkflowTests
+2026-11-30T23:20:12.900+05:00  INFO 14444 --- [spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.BookWorkflowTests]: BookWorkflowTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:20:12.908+05:00  INFO 14444 --- [spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.BookWorkflowTests
+2026-11-30T23:20:12.909+05:00  INFO 14444 --- [spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.BookWorkflowTests]: BookWorkflowTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:20:12.911+05:00  INFO 14444 --- [spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.BookWorkflowTests
+2026-11-30T23:20:12.922+05:00  INFO 14444 --- [spring-lab] [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-11-30T23:20:12.972+05:00  INFO 14444 --- [spring-lab] [           main] kz.iitu.springlab.BookWorkflowTests      : Starting BookWorkflowTests using Java 25.0.2 with PID 14444 (started by ΐπησμ in C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01)
+2026-11-30T23:20:12.972+05:00  INFO 14444 --- [spring-lab] [           main] kz.iitu.springlab.BookWorkflowTests      : The following 1 profile is active: "test"
+2026-11-30T23:20:13.431+05:00  INFO 14444 --- [spring-lab] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-11-30T23:20:13.432+05:00  INFO 14444 --- [spring-lab] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-30T23:20:13.449+05:00  INFO 14444 --- [spring-lab] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 15 ms. Found 3 JPA repository interfaces.
+2026-11-30T23:20:13.602+05:00  INFO 14444 --- [spring-lab] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-11-30T23:20:13.604+05:00  INFO 14444 --- [spring-lab] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:securitylab user=SA
+2026-11-30T23:20:13.604+05:00  INFO 14444 --- [spring-lab] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-11-30T23:20:13.604+05:00  INFO 14444 --- [spring-lab] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:h2:mem:securitylab (H2 2.4)
+2026-11-30T23:20:13.611+05:00  WARN 14444 --- [spring-lab] [           main] o.f.c.internal.database.base.Database    : Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026-11-30T23:20:13.630+05:00  INFO 14444 --- [spring-lab] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.016s)
+2026-11-30T23:20:13.634+05:00  INFO 14444 --- [spring-lab] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "PUBLIC": 6
+2026-11-30T23:20:13.634+05:00  INFO 14444 --- [spring-lab] [           main] o.f.core.internal.command.DbMigrate      : Schema "PUBLIC" is up to date. No migration necessary.
+2026-11-30T23:20:13.660+05:00  INFO 14444 --- [spring-lab] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-30T23:20:13.685+05:00  INFO 14444 --- [spring-lab] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-30T23:20:13.686+05:00  INFO 14444 --- [spring-lab] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:securitylab]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: SECURITYLAB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-30T23:20:13.740+05:00  INFO 14444 --- [spring-lab] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-30T23:20:13.744+05:00  INFO 14444 --- [spring-lab] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-30T23:20:13.758+05:00  INFO 14444 --- [spring-lab] [           main] k.i.springlab.lifecycle.LifecycleDemo    : LIFECYCLE >> 30.11.2026 23:20:13 1. Constructor called
+2026-11-30T23:20:13.759+05:00  INFO 14444 --- [spring-lab] [           main] k.i.springlab.lifecycle.LifecycleDemo    : LIFECYCLE >> 30.11.2026 23:20:13 2. @PostConstruct executed
+2026-11-30T23:20:13.761+05:00  INFO 14444 --- [spring-lab] [           main] k.i.springlab.notify.TitlecaseNotifier   : TITLECASE NOTIFIER >> initialized
+2026-11-30T23:20:14.012+05:00  INFO 14444 --- [spring-lab] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name databaseUserDetailsService
+2026-11-30T23:20:14.086+05:00  INFO 14444 --- [spring-lab] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-11-30T23:20:14.348+05:00  INFO 14444 --- [spring-lab] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-30T23:20:14.348+05:00  INFO 14444 --- [spring-lab] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-30T23:20:14.354+05:00  INFO 14444 --- [spring-lab] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-11-30T23:20:14.359+05:00  INFO 14444 --- [spring-lab] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 11 ms
+2026-11-30T23:20:14.422+05:00  INFO 14444 --- [spring-lab] [           main] kz.iitu.springlab.BookWorkflowTests      : Started BookWorkflowTests in 1.5 seconds (process running for 12.933)
+2026-11-30T23:20:14.423+05:00  INFO 14444 --- [spring-lab] [           main] k.iitu.springlab.config.ContainerReport  : Bean definitions in total: 609
+2026-11-30T23:20:14.423+05:00  INFO 14444 --- [spring-lab] [           main] k.iitu.springlab.config.ContainerReport  : Notifier implementations: [console, email, noop, titlecase]
+2026-11-30T23:20:14.423+05:00  INFO 14444 --- [spring-lab] [           main] k.iitu.springlab.config.ContainerReport  : Type of the notificationService bean: kz.iitu.springlab.notify.NotificationService
+2026-11-30T23:20:14.424+05:00  WARN 14444 --- [spring-lab] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-30T23:20:14.424+05:00  WARN 14444 --- [spring-lab] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-30T23:20:14.771+05:00  INFO 14444 --- [spring-lab] [           main] k.i.springlab.web.ApiExceptionHandler    : Handled HandlerMethodValidationException in book search
+2026-11-30T23:20:14.782+05:00  INFO 14444 --- [spring-lab] [           main] k.i.springlab.web.ApiExceptionHandler    : Handled HandlerMethodValidationException in book search
+2026-11-30T23:20:15.262+05:00  WARN 14444 --- [spring-lab] [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'DELETE' is not supported]
+2026-11-30T23:20:15.279+05:00  INFO 14444 --- [spring-lab] [           main] k.i.springlab.web.ApiExceptionHandler    : Handled HandlerMethodValidationException in book search
+2026-11-30T23:20:15.286+05:00  INFO 14444 --- [spring-lab] [           main] k.i.springlab.web.ApiExceptionHandler    : Handled HandlerMethodValidationException in book search
+2026-11-30T23:20:15.309+05:00  INFO 14444 --- [spring-lab] [           main] k.i.springlab.web.ApiExceptionHandler    : Handled HandlerMethodValidationException in book search
+[INFO] Tests run: 26, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.450 s -- in kz.iitu.springlab.BookWorkflowTests
+[INFO] Running kz.iitu.springlab.NoDigitsValidatorTests
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in kz.iitu.springlab.NoDigitsValidatorTests
+[INFO] Running kz.iitu.springlab.SecurityIntegrationTests
+2026-11-30T23:20:15.365+05:00  INFO 14444 --- [spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.SecurityIntegrationTests]: SecurityIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:20:15.368+05:00  INFO 14444 --- [spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.SecurityIntegrationTests
+2026-11-30T23:20:15.369+05:00  INFO 14444 --- [spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.SecurityIntegrationTests]: SecurityIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:20:15.371+05:00  INFO 14444 --- [spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.SecurityIntegrationTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.595 s -- in kz.iitu.springlab.SecurityIntegrationTests
+[INFO] Running kz.iitu.springlab.ShelfApiSecurityTests
+2026-11-30T23:20:15.960+05:00  INFO 14444 --- [spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.ShelfApiSecurityTests]: ShelfApiSecurityTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:20:15.962+05:00  INFO 14444 --- [spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.ShelfApiSecurityTests
+2026-11-30T23:20:15.963+05:00  INFO 14444 --- [spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.ShelfApiSecurityTests]: ShelfApiSecurityTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:20:15.964+05:00  INFO 14444 --- [spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.ShelfApiSecurityTests
+2026-11-30T23:20:16.028+05:00  INFO 14444 --- [spring-lab] [           main] kz.iitu.springlab.shelf.ShelfService     : cache miss: building layout of shelf A1 from the database
+2026-11-30T23:20:16.092+05:00  INFO 14444 --- [spring-lab] [        async-1] k.i.springlab.shelf.StockAlertService    : sending stock-level alert for slot 3 on async-1
+2026-11-30T23:20:16.099+05:00  INFO 14444 --- [spring-lab] [           main] kz.iitu.springlab.shelf.ShelfService     : cache miss: building layout of shelf Z9 from the database
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.145 s -- in kz.iitu.springlab.ShelfApiSecurityTests
+[INFO] Running kz.iitu.springlab.ShelfCacheTests
+2026-11-30T23:20:16.108+05:00  INFO 14444 --- [spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.ShelfCacheTests]: ShelfCacheTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:20:16.109+05:00  INFO 14444 --- [spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.ShelfCacheTests
+2026-11-30T23:20:16.110+05:00  INFO 14444 --- [spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.ShelfCacheTests]: ShelfCacheTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:20:16.110+05:00  INFO 14444 --- [spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.ShelfCacheTests
+2026-11-30T23:20:16.218+05:00  INFO 14444 --- [spring-lab] [        async-1] k.i.springlab.shelf.StockAlertService    : stock-level alert sent: Spring in Action on A1: 1 left, minimum 2 (thread async-1)
+2026-11-30T23:20:16.225+05:00  INFO 14444 --- [spring-lab] [           main] kz.iitu.springlab.shelf.ShelfService     : cache miss: building layout of shelf A1 from the database
+2026-11-30T23:20:16.244+05:00  INFO 14444 --- [spring-lab] [           main] kz.iitu.springlab.shelf.ShelfService     : cache miss: building layout of shelf B2 from the database
+2026-11-30T23:20:16.253+05:00  INFO 14444 --- [spring-lab] [           main] kz.iitu.springlab.shelf.ShelfService     : cache miss: building layout of shelf B2 from the database
+2026-11-30T23:20:16.258+05:00  INFO 14444 --- [spring-lab] [           main] kz.iitu.springlab.shelf.ShelfService     : cache miss: building layout of shelf A1 from the database
+2026-11-30T23:20:16.262+05:00  INFO 14444 --- [spring-lab] [           main] kz.iitu.springlab.shelf.ShelfService     : cache miss: building layout of shelf B2 from the database
+2026-11-30T23:20:16.272+05:00  INFO 14444 --- [spring-lab] [           main] kz.iitu.springlab.shelf.ShelfService     : cache miss: building layout of shelf B2 from the database
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.169 s -- in kz.iitu.springlab.ShelfCacheTests
+[INFO] Running kz.iitu.springlab.SpringLab01ApplicationTests
+2026-11-30T23:20:16.277+05:00  INFO 14444 --- [spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.SpringLab01ApplicationTests]: SpringLab01ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:20:16.279+05:00  INFO 14444 --- [spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.SpringLab01ApplicationTests
+2026-11-30T23:20:16.280+05:00  INFO 14444 --- [spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.SpringLab01ApplicationTests]: SpringLab01ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:20:16.281+05:00  INFO 14444 --- [spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.SpringLab01ApplicationTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in kz.iitu.springlab.SpringLab01ApplicationTests
+[INFO] Running kz.iitu.springlab.StockAlertAsyncTests
+2026-11-30T23:20:16.286+05:00  INFO 14444 --- [spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.StockAlertAsyncTests]: StockAlertAsyncTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:20:16.287+05:00  INFO 14444 --- [spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.StockAlertAsyncTests
+2026-11-30T23:20:16.288+05:00  INFO 14444 --- [spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.StockAlertAsyncTests]: StockAlertAsyncTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:20:16.288+05:00  INFO 14444 --- [spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.StockAlertAsyncTests
+2026-11-30T23:20:16.292+05:00  INFO 14444 --- [spring-lab] [           main] k.i.springlab.shelf.StockAlertService    : self-invocation: calling stockLevelAlert on main
+2026-11-30T23:20:16.292+05:00  INFO 14444 --- [spring-lab] [           main] k.i.springlab.shelf.StockAlertService    : sending stock-level alert for slot 3 on main
+2026-11-30T23:20:16.397+05:00  INFO 14444 --- [spring-lab] [           main] k.i.springlab.shelf.StockAlertService    : stock-level alert sent: Spring in Action on A1: 1 left, minimum 2 (thread main)
+2026-11-30T23:20:16.402+05:00  INFO 14444 --- [spring-lab] [        async-1] k.i.springlab.shelf.StockAlertService    : sending stock-level alert for slot 3 on async-1
+2026-11-30T23:20:16.505+05:00  INFO 14444 --- [spring-lab] [        async-1] k.i.springlab.shelf.StockAlertService    : stock-level alert sent: Spring in Action on A1: 1 left, minimum 2 (thread async-1)
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.222 s -- in kz.iitu.springlab.StockAlertAsyncTests
+[INFO] Running kz.iitu.springlab.Variant12SecurityTests
+2026-11-30T23:20:16.509+05:00  INFO 14444 --- [spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.Variant12SecurityTests]: Variant12SecurityTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:20:16.511+05:00  INFO 14444 --- [spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.Variant12SecurityTests
+2026-11-30T23:20:16.512+05:00  INFO 14444 --- [spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.Variant12SecurityTests]: Variant12SecurityTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:20:16.513+05:00  INFO 14444 --- [spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.Variant12SecurityTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 s -- in kz.iitu.springlab.Variant12SecurityTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 56, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ spring-lab-01 ---
+[INFO] Building jar: C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\target\spring-lab-01-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:4.1.1:repackage (repackage) @ spring-lab-01 ---
+[INFO] Replacing main artifact C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\target\spring-lab-01-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\target\spring-lab-01-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  27.981 s
+[INFO] Finished at: 2026-11-30T23:20:18+05:00
+[INFO] ------------------------------------------------------------------------

@@ -1,5 +1,32 @@
 # Spring Laboratory Works
 
+Kassymzhanov Arzum · IT1-2404IS · RWPSF 3305. One branch per laboratory work (`lab01` … `lab13`);
+each branch contains all earlier work.
+
+| Lab | Topic | Where |
+|---|---|---|
+| 13 | Caching (Redis), @Async, @Scheduled, virtual threads vs WebFlux | [evidence](docs/lab13-evidence.md), `reactive-demo/`, `scripts/lab13/` |
+| 12 | Testing: JUnit 5, Mockito, slices, RestTestClient, Testcontainers, JaCoCo | [`testing-spring-lab/`](testing-spring-lab/), [evidence](testing-spring-lab/EVIDENCE.md) |
+| 11 | JWT, OAuth 2.1 / OIDC, RBAC, ABAC | [report](docs/lab11/report.md), [script](docs/lab11/lab11_token_lab.py) |
+| 10 | Spring Security | below |
+| 09 | Transactions and schema versioning | below |
+
+## Laboratory 13 — Caching, async, scheduling, concurrency models (variant 12)
+
+- `GET /api/shelves/{code}` → `ShelfService.layout`, cached in Redis (cache `shelves`); `PUT .../location`
+  and `PUT .../slots/{n}/quantity` evict. Stock below its minimum raises an `@Async` alert (`async-*`).
+- `POST /api/shelves/{code}/slots/{n}/alert?mode=proxy|self` shows the @Async proxy and the self-invocation mistake.
+- `DailyStatisticsJob`: cron `0 50 23 * * *`, zone `Asia/Almaty` (`--app.stats.cron="0/20 * * * * *"` for a demo).
+- Profile `perf`: `/api/slow` (300 ms), Tomcat pool 20; add `--spring.threads.virtual.enabled=true` for virtual threads.
+- `reactive-demo/`: WebFlux on port 8081 with `/slow`, `/blocking`, `/blocking-fixed`.
+
+```bat
+docker compose up -d db redis
+mvnw spring-boot:run
+:: build, tests and every measurement in one go (falls back to the portable PostgreSQL without Docker):
+scripts\lab13\run-lab13.cmd
+```
+
 ## Laboratory 10 — Spring Security
 
 The catalogue uses form login backed by PostgreSQL 16, BCrypt, role checks

@@ -1,0 +1,28 @@
+cache / async / scheduled walkthrough
+[23:22:19.780] task 1.1 first read of shelf A1 (expect cache miss + select)
+200 {"code":"A1","location":"Reading hall, row A","capacity":6,"used":3,"slots":[{"slotNo":1,"bookTitle":"Effective Java","quantity":5,"minQuantity":2,"lowStock":false},{"slotNo":2,"bookTitle":"Clean Code","quantity":3,"minQuantity":2,"lowStock":false},{"slotNo":3,"bookTitle":"Spring in Action","quantity":1,"minQuantity":2,"lowStock":true}]}
+[23:22:20.408] task 1.1 second identical read (expect no SQL)
+200 {"code":"A1","location":"Reading hall, row A","capacity":6,"used":3,"slots":[{"slotNo":1,"bookTitle":"Effective Java","quantity":5,"minQuantity":2,"lowStock":false},{"slotNo":2,"bookTitle":"Clean Code","quantity":3,"minQuantity":2,"lowStock":false},{"slotNo":3,"bookTitle":"Spring in Action","quantity":1,"minQuantity":2,"lowStock":true}]}
+[23:22:20.949] task 1.3 redis-cli KEYS and TTL
+[23:22:20.951] task 1.3 GET /actuator/caches
+200 123 34 99 97 99 104 101 77 97 110 97 103 101 114 115 34 58 123 34 99 97 99 104 101 77 97 110 97 103 101 114 34 58 123 34 99 97 99 104 101 115 34 58 123 34 115 104 101 108 118 101 115 34 58 123 34 116 97 114 103 101 116 34 58 34 106 97 118 97 46 117 116 105 108 46 99 111 110 99 117 114 114 101 110 116 46 67 111 110 99 117 114 114 101 110 116 72 97 115 104 77 97 112 34 125 125 125 125 125
+[23:22:20.999] task 1.2 update: relocate shelf A1 (evicts)
+204 
+[23:22:21.597] task 1.2 read after update (expect cache miss + select again)
+200 {"code":"A1","location":"Reading hall, row A (moved)","capacity":6,"used":3,"slots":[{"slotNo":1,"bookTitle":"Effective Java","quantity":5,"minQuantity":2,"lowStock":false},{"slotNo":2,"bookTitle":"Clean Code","quantity":3,"minQuantity":2,"lowStock":false},{"slotNo":3,"bookTitle":"Spring in Action","quantity":1,"minQuantity":2,"lowStock":true}]}
+[23:22:22.137] task 2 POST alert mode=proxy (curl time_total)
+time_total=0.028426 s; body={"requestThread":"http-nio-127.0.0.1-8080-exec-1","slotId":3,"mode":"proxy"}
+[23:22:25.226] task 2 POST alert mode=self (curl time_total)
+time_total=2.022495 s; body={"requestThread":"http-nio-127.0.0.1-8080-exec-3","slotId":3,"mode":"self"}
+[23:22:30.303] task 2 POST alert mode=proxy (curl time_total)
+time_total=0.008843 s; body={"requestThread":"http-nio-127.0.0.1-8080-exec-4","slotId":3,"mode":"proxy"}
+[23:22:33.347] task 2 POST alert mode=self (curl time_total)
+time_total=2.017026 s; body={"requestThread":"http-nio-127.0.0.1-8080-exec-7","slotId":3,"mode":"self"}
+[23:22:38.403] task 2 POST alert mode=proxy (curl time_total)
+time_total=0.008406 s; body={"requestThread":"http-nio-127.0.0.1-8080-exec-10","slotId":3,"mode":"proxy"}
+[23:22:41.439] task 2 POST alert mode=self (curl time_total)
+time_total=2.016979 s; body={"requestThread":"http-nio-127.0.0.1-8080-exec-1","slotId":3,"mode":"self"}
+[23:22:46.487] task 2 stock update that drops slot 1 below its minimum (alert must not delay the response)
+status and time_total: 204 0.018209
+[23:22:46.536] task 3 waiting 45 s for the scheduled job (cron 0/20 * * * * *, zone Asia/Almaty)
+[23:23:31.547] end of walkthrough
