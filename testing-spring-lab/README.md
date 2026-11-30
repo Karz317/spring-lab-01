@@ -55,3 +55,5 @@ Without Docker the class is reported as skipped.
 
 On Windows, `run-lab12-tests.cmd` runs the suite twice (without and with the `coverage-gap`
 tests), writes logs to `logs\` and keeps both reports in `docs\jacoco-initial` and `docs\jacoco-final`.
+
+Measured results (tests, JaCoCo before/after): see [EVIDENCE.md](EVIDENCE.md).
