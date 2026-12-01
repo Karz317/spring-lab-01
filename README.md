@@ -5,7 +5,7 @@ each branch contains all earlier work.
 
 | Lab | Topic | Where |
 |---|---|---|
-| 13 | Caching (Redis), @Async, @Scheduled, virtual threads vs WebFlux | [evidence](docs/lab13-evidence.md), `reactive-demo/`, `scripts/lab13/` |
+| 13 | Caching (Redis), @Async, @Scheduled, virtual threads vs WebFlux | [report](docs/lab13/report.md) ([.docx](docs/lab13/Lab13_Kassymzhanov_Arzum.docx)), [evidence](docs/lab13-evidence.md), `reactive-demo/` |
 | 12 | Testing: JUnit 5, Mockito, slices, RestTestClient, Testcontainers, JaCoCo | [`testing-spring-lab/`](testing-spring-lab/), [evidence](testing-spring-lab/EVIDENCE.md) |
 | 11 | JWT, OAuth 2.1 / OIDC, RBAC, ABAC | [report](docs/lab11/report.md), [script](docs/lab11/lab11_token_lab.py) |
 | 10 | Spring Security | below |
@@ -25,6 +25,8 @@ docker compose up -d db redis
 mvnw spring-boot:run
 :: build, tests and every measurement in one go (falls back to the portable PostgreSQL without Docker):
 scripts\lab13\run-lab13.cmd
+:: start the catalogue (8080) and reactive-demo (8081) for the demonstration:
+scripts\lab13\start-demo.cmd
 ```
 
 ## Laboratory 10 — Spring Security

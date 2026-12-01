@@ -3,7 +3,7 @@
 Kassymzhanov Arzum · IT1-2404IS · **variant 12**: `ShelfService.layout` · Redis; @Async stock-level alert;
 @Scheduled daily statistics, cron 23:50; load test 300 ms · Tomcat pool 20 · concurrency 100.
 
-Measured on 30 Nov 2026, 23:20–23:28, by `scripts/lab13/run-lab13.ps1`; every raw output is in `docs/lab13/raw/`.
+Full report: [docs/lab13/report.md](lab13/report.md). Measured on 30 Nov 2026, 23:20–23:28, by `scripts/lab13/run-lab13.ps1`; every raw output is in `docs/lab13/raw/`.
 
 | Machine | Value |
 |---|---|
