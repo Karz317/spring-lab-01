@@ -1,0 +1,126 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-11-30T23:22:10.475+05:00  INFO 14944 --- [spring-lab] [           main] k.iitu.springlab.SpringLab01Application  : Starting SpringLab01Application v0.0.1-SNAPSHOT using Java 25.0.2 with PID 14944 (C:\Users\Арзум\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\target\spring-lab-01-0.0.1-SNAPSHOT.jar started by Арзум in C:\Users\Арзум\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01)
+2026-11-30T23:22:10.478+05:00  INFO 14944 --- [spring-lab] [           main] k.iitu.springlab.SpringLab01Application  : No active profile set, falling back to 1 default profile: "default"
+2026-11-30T23:22:12.016+05:00  INFO 14944 --- [spring-lab] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-11-30T23:22:12.020+05:00  INFO 14944 --- [spring-lab] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-30T23:22:12.160+05:00  INFO 14944 --- [spring-lab] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 129 ms. Found 3 JPA repository interfaces.
+2026-11-30T23:22:13.358+05:00  INFO 14944 --- [spring-lab] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-11-30T23:22:13.375+05:00  INFO 14944 --- [spring-lab] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-30T23:22:13.376+05:00  INFO 14944 --- [spring-lab] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-11-30T23:22:13.420+05:00  INFO 14944 --- [spring-lab] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2879 ms
+2026-11-30T23:22:13.982+05:00  INFO 14944 --- [spring-lab] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-30T23:22:14.219+05:00  INFO 14944 --- [spring-lab] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7981963f
+2026-11-30T23:22:14.222+05:00  INFO 14944 --- [spring-lab] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-30T23:22:14.242+05:00  INFO 14944 --- [spring-lab] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://127.0.0.1:15432/springlab (PostgreSQL 16.14)
+2026-11-30T23:22:14.347+05:00  INFO 14944 --- [spring-lab] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.048s)
+2026-11-30T23:22:14.363+05:00  INFO 14944 --- [spring-lab] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 6
+2026-11-30T23:22:14.367+05:00  INFO 14944 --- [spring-lab] [           main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-11-30T23:22:14.485+05:00  INFO 14944 --- [spring-lab] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-30T23:22:14.541+05:00  INFO 14944 --- [spring-lab] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-11-30T23:22:14.967+05:00  INFO 14944 --- [spring-lab] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-30T23:22:15.041+05:00  INFO 14944 --- [spring-lab] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://127.0.0.1:15432/springlab]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.14
+	Default catalog/schema: springlab/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-30T23:22:15.893+05:00  INFO 14944 --- [spring-lab] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-30T23:22:15.962+05:00  INFO 14944 --- [spring-lab] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-30T23:22:16.034+05:00  INFO 14944 --- [spring-lab] [           main] k.i.springlab.lifecycle.LifecycleDemo    : LIFECYCLE >> 30.11.2026 23:22:16 1. Constructor called
+2026-11-30T23:22:16.036+05:00  INFO 14944 --- [spring-lab] [           main] k.i.springlab.lifecycle.LifecycleDemo    : LIFECYCLE >> 30.11.2026 23:22:16 2. @PostConstruct executed
+2026-11-30T23:22:16.041+05:00  INFO 14944 --- [spring-lab] [           main] k.i.springlab.notify.TitlecaseNotifier   : TITLECASE NOTIFIER >> initialized
+2026-11-30T23:22:16.134+05:00  INFO 14944 --- [spring-lab] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-30T23:22:17.423+05:00  INFO 14944 --- [spring-lab] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name databaseUserDetailsService
+2026-11-30T23:22:17.658+05:00  INFO 14944 --- [spring-lab] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-11-30T23:22:18.679+05:00  INFO 14944 --- [spring-lab] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-11-30T23:22:18.771+05:00  INFO 14944 --- [spring-lab] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-11-30T23:22:18.785+05:00  INFO 14944 --- [spring-lab] [           main] k.iitu.springlab.SpringLab01Application  : Started SpringLab01Application in 8.88 seconds (process running for 9.437)
+2026-11-30T23:22:18.853+05:00  INFO 14944 --- [spring-lab] [           main] k.iitu.springlab.config.ContainerReport  : Bean definitions in total: 602
+2026-11-30T23:22:18.853+05:00  INFO 14944 --- [spring-lab] [           main] k.iitu.springlab.config.ContainerReport  : Notifier implementations: [console, email, noop, titlecase]
+2026-11-30T23:22:18.854+05:00  INFO 14944 --- [spring-lab] [           main] k.iitu.springlab.config.ContainerReport  : Type of the notificationService bean: kz.iitu.springlab.notify.NotificationService
+2026-11-30T23:22:18.855+05:00  WARN 14944 --- [spring-lab] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-30T23:22:18.856+05:00  WARN 14944 --- [spring-lab] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-30T23:22:18.946+05:00  INFO 14944 --- [spring-lab] [0.1-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-30T23:22:18.946+05:00  INFO 14944 --- [spring-lab] [0.1-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-30T23:22:18.948+05:00  INFO 14944 --- [spring-lab] [0.1-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-11-30T23:22:19.337+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-3] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,r1_0.user_id,r1_0.role,au1_0.username from app_user au1_0 left join user_role r1_0 on au1_0.id=r1_0.user_id where au1_0.username=?
+2026-11-30T23:22:19.804+05:00  INFO 14944 --- [spring-lab] [0.1-8080-exec-6] kz.iitu.springlab.shelf.ShelfService     : cache miss: building layout of shelf A1 from the database
+2026-11-30T23:22:19.812+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-6] org.hibernate.SQL                        : select distinct s1_0.id,s1_0.capacity,s1_0.code,s1_0.location,s2_0.shelf_id,s2_0.id,s2_0.book_title,s2_0.min_quantity,s2_0.quantity,s2_0.slot_no from shelf s1_0 left join shelf_slot s2_0 on s1_0.id=s2_0.shelf_id where s1_0.code=? order by s2_0.slot_no
+2026-11-30T23:22:20.012+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select count(*) from shelf s1_0
+2026-11-30T23:22:20.015+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select count(*) from shelf_slot ss1_0
+2026-11-30T23:22:20.018+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select count(ss1_0.id) from shelf_slot ss1_0 where ss1_0.quantity<ss1_0.min_quantity
+2026-11-30T23:22:20.025+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select coalesce(sum(ss1_0.quantity),0) from shelf_slot ss1_0
+2026-11-30T23:22:20.027+05:00  INFO 14944 --- [spring-lab] [        sched-1] k.i.springlab.shelf.DailyStatisticsJob   : daily statistics: shelves=2, slots=5, low-stock slots=1, copies=15 (thread sched-1)
+2026-11-30T23:22:21.040+05:00 DEBUG 14944 --- [spring-lab] [.1-8080-exec-10] org.hibernate.SQL                        : select s1_0.id,s1_0.capacity,s1_0.code,s1_0.location from shelf s1_0 where s1_0.code=?
+2026-11-30T23:22:21.062+05:00 DEBUG 14944 --- [spring-lab] [.1-8080-exec-10] org.hibernate.SQL                        : update shelf set capacity=?,code=?,location=? where id=?
+2026-11-30T23:22:21.601+05:00  INFO 14944 --- [spring-lab] [0.1-8080-exec-9] kz.iitu.springlab.shelf.ShelfService     : cache miss: building layout of shelf A1 from the database
+2026-11-30T23:22:21.604+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-9] org.hibernate.SQL                        : select distinct s1_0.id,s1_0.capacity,s1_0.code,s1_0.location,s2_0.shelf_id,s2_0.id,s2_0.book_title,s2_0.min_quantity,s2_0.quantity,s2_0.slot_no from shelf s1_0 left join shelf_slot s2_0 on s1_0.id=s2_0.shelf_id where s1_0.code=? order by s2_0.slot_no
+2026-11-30T23:22:22.168+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-1] org.hibernate.SQL                        : select ss1_0.id,ss1_0.book_title,ss1_0.min_quantity,ss1_0.quantity,ss1_0.shelf_id,ss1_0.slot_no from shelf_slot ss1_0 join shelf s1_0 on s1_0.id=ss1_0.shelf_id where s1_0.code=? and ss1_0.slot_no=?
+2026-11-30T23:22:22.178+05:00  INFO 14944 --- [spring-lab] [        async-1] k.i.springlab.shelf.StockAlertService    : sending stock-level alert for slot 3 on async-1
+2026-11-30T23:22:24.187+05:00 DEBUG 14944 --- [spring-lab] [        async-1] org.hibernate.SQL                        : select ss1_0.id,ss1_0.book_title,ss1_0.min_quantity,ss1_0.quantity,ss1_0.shelf_id,ss1_0.slot_no from shelf_slot ss1_0 where ss1_0.id=?
+2026-11-30T23:22:24.191+05:00 DEBUG 14944 --- [spring-lab] [        async-1] org.hibernate.SQL                        : select s1_0.id,s1_0.capacity,s1_0.code,s1_0.location from shelf s1_0 where s1_0.id=?
+2026-11-30T23:22:24.196+05:00  INFO 14944 --- [spring-lab] [        async-1] k.i.springlab.shelf.StockAlertService    : stock-level alert sent: Spring in Action on A1: 1 left, minimum 2 (thread async-1)
+2026-11-30T23:22:25.250+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-3] org.hibernate.SQL                        : select ss1_0.id,ss1_0.book_title,ss1_0.min_quantity,ss1_0.quantity,ss1_0.shelf_id,ss1_0.slot_no from shelf_slot ss1_0 join shelf s1_0 on s1_0.id=ss1_0.shelf_id where s1_0.code=? and ss1_0.slot_no=?
+2026-11-30T23:22:25.252+05:00  INFO 14944 --- [spring-lab] [0.1-8080-exec-3] k.i.springlab.shelf.StockAlertService    : self-invocation: calling stockLevelAlert on http-nio-127.0.0.1-8080-exec-3
+2026-11-30T23:22:25.252+05:00  INFO 14944 --- [spring-lab] [0.1-8080-exec-3] k.i.springlab.shelf.StockAlertService    : sending stock-level alert for slot 3 on http-nio-127.0.0.1-8080-exec-3
+2026-11-30T23:22:27.255+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-3] org.hibernate.SQL                        : select ss1_0.id,ss1_0.book_title,ss1_0.min_quantity,ss1_0.quantity,ss1_0.shelf_id,ss1_0.slot_no from shelf_slot ss1_0 where ss1_0.id=?
+2026-11-30T23:22:27.257+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-3] org.hibernate.SQL                        : select s1_0.id,s1_0.capacity,s1_0.code,s1_0.location from shelf s1_0 where s1_0.id=?
+2026-11-30T23:22:27.258+05:00  INFO 14944 --- [spring-lab] [0.1-8080-exec-3] k.i.springlab.shelf.StockAlertService    : stock-level alert sent: Spring in Action on A1: 1 left, minimum 2 (thread http-nio-127.0.0.1-8080-exec-3)
+2026-11-30T23:22:30.318+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-4] org.hibernate.SQL                        : select ss1_0.id,ss1_0.book_title,ss1_0.min_quantity,ss1_0.quantity,ss1_0.shelf_id,ss1_0.slot_no from shelf_slot ss1_0 join shelf s1_0 on s1_0.id=ss1_0.shelf_id where s1_0.code=? and ss1_0.slot_no=?
+2026-11-30T23:22:30.320+05:00  INFO 14944 --- [spring-lab] [        async-2] k.i.springlab.shelf.StockAlertService    : sending stock-level alert for slot 3 on async-2
+2026-11-30T23:22:32.322+05:00 DEBUG 14944 --- [spring-lab] [        async-2] org.hibernate.SQL                        : select ss1_0.id,ss1_0.book_title,ss1_0.min_quantity,ss1_0.quantity,ss1_0.shelf_id,ss1_0.slot_no from shelf_slot ss1_0 where ss1_0.id=?
+2026-11-30T23:22:32.325+05:00 DEBUG 14944 --- [spring-lab] [        async-2] org.hibernate.SQL                        : select s1_0.id,s1_0.capacity,s1_0.code,s1_0.location from shelf s1_0 where s1_0.id=?
+2026-11-30T23:22:32.327+05:00  INFO 14944 --- [spring-lab] [        async-2] k.i.springlab.shelf.StockAlertService    : stock-level alert sent: Spring in Action on A1: 1 left, minimum 2 (thread async-2)
+2026-11-30T23:22:33.361+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-7] org.hibernate.SQL                        : select ss1_0.id,ss1_0.book_title,ss1_0.min_quantity,ss1_0.quantity,ss1_0.shelf_id,ss1_0.slot_no from shelf_slot ss1_0 join shelf s1_0 on s1_0.id=ss1_0.shelf_id where s1_0.code=? and ss1_0.slot_no=?
+2026-11-30T23:22:33.363+05:00  INFO 14944 --- [spring-lab] [0.1-8080-exec-7] k.i.springlab.shelf.StockAlertService    : self-invocation: calling stockLevelAlert on http-nio-127.0.0.1-8080-exec-7
+2026-11-30T23:22:33.363+05:00  INFO 14944 --- [spring-lab] [0.1-8080-exec-7] k.i.springlab.shelf.StockAlertService    : sending stock-level alert for slot 3 on http-nio-127.0.0.1-8080-exec-7
+2026-11-30T23:22:35.366+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-7] org.hibernate.SQL                        : select ss1_0.id,ss1_0.book_title,ss1_0.min_quantity,ss1_0.quantity,ss1_0.shelf_id,ss1_0.slot_no from shelf_slot ss1_0 where ss1_0.id=?
+2026-11-30T23:22:35.368+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-7] org.hibernate.SQL                        : select s1_0.id,s1_0.capacity,s1_0.code,s1_0.location from shelf s1_0 where s1_0.id=?
+2026-11-30T23:22:35.370+05:00  INFO 14944 --- [spring-lab] [0.1-8080-exec-7] k.i.springlab.shelf.StockAlertService    : stock-level alert sent: Spring in Action on A1: 1 left, minimum 2 (thread http-nio-127.0.0.1-8080-exec-7)
+2026-11-30T23:22:38.415+05:00 DEBUG 14944 --- [spring-lab] [.1-8080-exec-10] org.hibernate.SQL                        : select ss1_0.id,ss1_0.book_title,ss1_0.min_quantity,ss1_0.quantity,ss1_0.shelf_id,ss1_0.slot_no from shelf_slot ss1_0 join shelf s1_0 on s1_0.id=ss1_0.shelf_id where s1_0.code=? and ss1_0.slot_no=?
+2026-11-30T23:22:38.417+05:00  INFO 14944 --- [spring-lab] [        async-3] k.i.springlab.shelf.StockAlertService    : sending stock-level alert for slot 3 on async-3
+2026-11-30T23:22:40.002+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select count(*) from shelf s1_0
+2026-11-30T23:22:40.005+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select count(*) from shelf_slot ss1_0
+2026-11-30T23:22:40.006+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select count(ss1_0.id) from shelf_slot ss1_0 where ss1_0.quantity<ss1_0.min_quantity
+2026-11-30T23:22:40.007+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select coalesce(sum(ss1_0.quantity),0) from shelf_slot ss1_0
+2026-11-30T23:22:40.008+05:00  INFO 14944 --- [spring-lab] [        sched-1] k.i.springlab.shelf.DailyStatisticsJob   : daily statistics: shelves=2, slots=5, low-stock slots=1, copies=15 (thread sched-1)
+2026-11-30T23:22:40.419+05:00 DEBUG 14944 --- [spring-lab] [        async-3] org.hibernate.SQL                        : select ss1_0.id,ss1_0.book_title,ss1_0.min_quantity,ss1_0.quantity,ss1_0.shelf_id,ss1_0.slot_no from shelf_slot ss1_0 where ss1_0.id=?
+2026-11-30T23:22:40.422+05:00 DEBUG 14944 --- [spring-lab] [        async-3] org.hibernate.SQL                        : select s1_0.id,s1_0.capacity,s1_0.code,s1_0.location from shelf s1_0 where s1_0.id=?
+2026-11-30T23:22:40.423+05:00  INFO 14944 --- [spring-lab] [        async-3] k.i.springlab.shelf.StockAlertService    : stock-level alert sent: Spring in Action on A1: 1 left, minimum 2 (thread async-3)
+2026-11-30T23:22:41.454+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-1] org.hibernate.SQL                        : select ss1_0.id,ss1_0.book_title,ss1_0.min_quantity,ss1_0.quantity,ss1_0.shelf_id,ss1_0.slot_no from shelf_slot ss1_0 join shelf s1_0 on s1_0.id=ss1_0.shelf_id where s1_0.code=? and ss1_0.slot_no=?
+2026-11-30T23:22:41.456+05:00  INFO 14944 --- [spring-lab] [0.1-8080-exec-1] k.i.springlab.shelf.StockAlertService    : self-invocation: calling stockLevelAlert on http-nio-127.0.0.1-8080-exec-1
+2026-11-30T23:22:41.456+05:00  INFO 14944 --- [spring-lab] [0.1-8080-exec-1] k.i.springlab.shelf.StockAlertService    : sending stock-level alert for slot 3 on http-nio-127.0.0.1-8080-exec-1
+2026-11-30T23:22:43.459+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-1] org.hibernate.SQL                        : select ss1_0.id,ss1_0.book_title,ss1_0.min_quantity,ss1_0.quantity,ss1_0.shelf_id,ss1_0.slot_no from shelf_slot ss1_0 where ss1_0.id=?
+2026-11-30T23:22:43.462+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-1] org.hibernate.SQL                        : select s1_0.id,s1_0.capacity,s1_0.code,s1_0.location from shelf s1_0 where s1_0.id=?
+2026-11-30T23:22:43.463+05:00  INFO 14944 --- [spring-lab] [0.1-8080-exec-1] k.i.springlab.shelf.StockAlertService    : stock-level alert sent: Spring in Action on A1: 1 left, minimum 2 (thread http-nio-127.0.0.1-8080-exec-1)
+2026-11-30T23:22:46.525+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-3] org.hibernate.SQL                        : select ss1_0.id,ss1_0.book_title,ss1_0.min_quantity,ss1_0.quantity,ss1_0.shelf_id,ss1_0.slot_no from shelf_slot ss1_0 join shelf s1_0 on s1_0.id=ss1_0.shelf_id where s1_0.code=? and ss1_0.slot_no=?
+2026-11-30T23:22:46.527+05:00  INFO 14944 --- [spring-lab] [        async-4] k.i.springlab.shelf.StockAlertService    : sending stock-level alert for slot 1 on async-4
+2026-11-30T23:22:46.528+05:00 DEBUG 14944 --- [spring-lab] [0.1-8080-exec-3] org.hibernate.SQL                        : update shelf_slot set book_title=?,min_quantity=?,quantity=?,shelf_id=?,slot_no=? where id=?
+2026-11-30T23:22:48.530+05:00 DEBUG 14944 --- [spring-lab] [        async-4] org.hibernate.SQL                        : select ss1_0.id,ss1_0.book_title,ss1_0.min_quantity,ss1_0.quantity,ss1_0.shelf_id,ss1_0.slot_no from shelf_slot ss1_0 where ss1_0.id=?
+2026-11-30T23:22:48.533+05:00 DEBUG 14944 --- [spring-lab] [        async-4] org.hibernate.SQL                        : select s1_0.id,s1_0.capacity,s1_0.code,s1_0.location from shelf s1_0 where s1_0.id=?
+2026-11-30T23:22:48.534+05:00  INFO 14944 --- [spring-lab] [        async-4] k.i.springlab.shelf.StockAlertService    : stock-level alert sent: Effective Java on A1: 1 left, minimum 2 (thread async-4)
+2026-11-30T23:23:00.001+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select count(*) from shelf s1_0
+2026-11-30T23:23:00.004+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select count(*) from shelf_slot ss1_0
+2026-11-30T23:23:00.006+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select count(ss1_0.id) from shelf_slot ss1_0 where ss1_0.quantity<ss1_0.min_quantity
+2026-11-30T23:23:00.007+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select coalesce(sum(ss1_0.quantity),0) from shelf_slot ss1_0
+2026-11-30T23:23:00.007+05:00  INFO 14944 --- [spring-lab] [        sched-1] k.i.springlab.shelf.DailyStatisticsJob   : daily statistics: shelves=2, slots=5, low-stock slots=2, copies=11 (thread sched-1)
+2026-11-30T23:23:20.001+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select count(*) from shelf s1_0
+2026-11-30T23:23:20.003+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select count(*) from shelf_slot ss1_0
+2026-11-30T23:23:20.004+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select count(ss1_0.id) from shelf_slot ss1_0 where ss1_0.quantity<ss1_0.min_quantity
+2026-11-30T23:23:20.006+05:00 DEBUG 14944 --- [spring-lab] [        sched-1] org.hibernate.SQL                        : select coalesce(sum(ss1_0.quantity),0) from shelf_slot ss1_0
+2026-11-30T23:23:20.007+05:00  INFO 14944 --- [spring-lab] [        sched-1] k.i.springlab.shelf.DailyStatisticsJob   : daily statistics: shelves=2, slots=5, low-stock slots=2, copies=11 (thread sched-1)

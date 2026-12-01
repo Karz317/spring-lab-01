@@ -1,0 +1,42 @@
+PyJWT 2.15.0; fixed clock 2026-11-10 09:13:20 UTC
+
+Task A - inspect the teaching sample
+  parts: header=68 chars, payload=274 chars, signature=0 chars
+  header : {'alg': 'RS256', 'typ': 'JWT', 'kid': 'training-key-01'}
+  iss=https://identity.example.edu sub=user-1042 aud=https://api.example.edu
+  iat=2026-11-10 09:00:00 UTC exp=2026-11-10 10:00:00 UTC lifetime=60 min
+  scopes=['invoices:read', 'profile'] roles=['finance-analyst'] department=finance
+
+Task B - validation checklist with synthetic keys
+  [OK] Valid access token, read request: ACCEPT
+  [OK] Unsigned teaching sample: REJECT (signature)
+  [OK] Signature from untrusted key: REJECT (signature)
+  [OK] Issuer differs: REJECT (issuer)
+  [OK] Audience is another API: REJECT (audience)
+  [OK] Current time later than exp: REJECT (expired)
+  [OK] Scope lacks invoices:read: DENY (missing scope invoices:read)
+  [OK] ID Token presented as access token: REJECT (audience)
+  [OK] ID Token with API audience: REJECT (token purpose (not an access token))
+
+Task D - RBAC
+  [OK] Alex (viewer) -> invoices:read: ALLOW
+  [OK] Alex (viewer) -> invoices:update: DENY
+  [OK] Sam (finance-analyst) -> reports:read: ALLOW
+  [OK] Riley (billing-admin) -> users:manage: ALLOW
+
+Task E - ABAC
+  [OK] Case 1: ALLOW
+  [OK] Case 2: DENY (department mismatch)
+  [OK] Case 3: DENY (classification not permitted)
+  [OK] Case 4: DENY (device unmanaged)
+
+Task F - GET /invoices/{id}
+  [OK] Valid token, finance/internal, managed device: 200
+  [OK] Negative 1: confidential invoice: 403
+  [OK] Negative 2: expired token: 401
+  audit log (no bearer token stored):
+    {"ts": "2026-11-10 09:13:20 UTC", "sub": "user-1042", "jti": "a1b2c3", "action": "invoices:read", "resource": "/invoices/INV-2026-0042", "decision": "ALLOW", "status": 200, "reason": "policy satisfied", "policy_version": "finance-read-v1"}
+    {"ts": "2026-11-10 09:13:20 UTC", "sub": "user-1042", "jti": "a1b2c3", "action": "invoices:read", "resource": "/invoices/INV-2026-0077", "decision": "DENY", "status": 403, "reason": "DENY (classification not permitted)", "policy_version": "finance-read-v1"}
+    {"ts": "2026-11-10 09:13:20 UTC", "sub": null, "jti": null, "action": "invoices:read", "resource": "/invoices/INV-2026-0042", "decision": "DENY", "status": 401, "reason": "expired", "policy_version": "finance-read-v1"}
+
+SUMMARY: 20/20 checks match the expected results

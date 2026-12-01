@@ -1,0 +1,220 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< kz.iitu:testing-spring-lab >---------------------
+[INFO] Building testing-spring-lab 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ testing-spring-lab ---
+[INFO] Deleting C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\testing-spring-lab\target
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ testing-spring-lab ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ testing-spring-lab ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 13 source files with javac [debug parameters release 21] to target\classes
+[INFO] 
+[INFO] --- jacoco:0.8.14:instrument (instrument) @ testing-spring-lab ---
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ testing-spring-lab ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ testing-spring-lab ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 5 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ testing-spring-lab ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running Task API over real HTTP (RestTestClient, running server)
+23:26:10.302 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [kz.iitu.testinglab.http.TaskRestTestClientTests]: TaskRestTestClientTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+23:26:10.431 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration kz.iitu.testinglab.TestingSpringLabApplication for test class kz.iitu.testinglab.http.TaskRestTestClientTests
+23:26:10.520 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [kz.iitu.testinglab.http.TaskRestTestClientTests]: TaskRestTestClientTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+23:26:10.526 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration kz.iitu.testinglab.TestingSpringLabApplication for test class kz.iitu.testinglab.http.TaskRestTestClientTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-11-30T23:26:10.873+05:00  INFO 17264 --- [testing-spring-lab] [           main] k.i.t.http.TaskRestTestClientTests       : Starting TaskRestTestClientTests using Java 25.0.2 with PID 17264 (started by ΐπησμ in C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\testing-spring-lab)
+2026-11-30T23:26:10.875+05:00  INFO 17264 --- [testing-spring-lab] [           main] k.i.t.http.TaskRestTestClientTests       : No active profile set, falling back to 1 default profile: "default"
+2026-11-30T23:26:11.575+05:00  INFO 17264 --- [testing-spring-lab] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-30T23:26:11.639+05:00  INFO 17264 --- [testing-spring-lab] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 54 ms. Found 1 JPA repository interface.
+2026-11-30T23:26:12.212+05:00  INFO 17264 --- [testing-spring-lab] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 0 (http)
+2026-11-30T23:26:12.227+05:00  INFO 17264 --- [testing-spring-lab] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-30T23:26:12.227+05:00  INFO 17264 --- [testing-spring-lab] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-11-30T23:26:12.287+05:00  INFO 17264 --- [testing-spring-lab] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1378 ms
+2026-11-30T23:26:12.480+05:00  INFO 17264 --- [testing-spring-lab] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-30T23:26:12.544+05:00  INFO 17264 --- [testing-spring-lab] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-11-30T23:26:12.944+05:00  INFO 17264 --- [testing-spring-lab] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-30T23:26:12.972+05:00  INFO 17264 --- [testing-spring-lab] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-30T23:26:13.124+05:00  INFO 17264 --- [testing-spring-lab] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:a8d0ca51-6e26-40ae-8de2-a9fb64a6f4f0 user=SA
+2026-11-30T23:26:13.125+05:00  INFO 17264 --- [testing-spring-lab] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-30T23:26:13.179+05:00  INFO 17264 --- [testing-spring-lab] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:a8d0ca51-6e26-40ae-8de2-a9fb64a6f4f0]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: A8D0CA51-6E26-40AE-8DE2-A9FB64A6F4F0/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-30T23:26:13.960+05:00  INFO 17264 --- [testing-spring-lab] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-30T23:26:13.993+05:00  INFO 17264 --- [testing-spring-lab] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-30T23:26:14.084+05:00  INFO 17264 --- [testing-spring-lab] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-30T23:26:15.258+05:00  INFO 17264 --- [testing-spring-lab] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 60727 (http) with context path '/'
+2026-11-30T23:26:15.264+05:00  INFO 17264 --- [testing-spring-lab] [           main] k.i.t.http.TaskRestTestClientTests       : Started TaskRestTestClientTests in 4.676 seconds (process running for 5.939)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Error opening zip file or JAR manifest missing: C:\Users\ΐπησμ\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.11\byte-buddy-agent-1.18.11.jar
+2026-11-30T23:26:15.723+05:00  INFO 17264 --- [testing-spring-lab] [1-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-30T23:26:15.724+05:00  INFO 17264 --- [testing-spring-lab] [1-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-30T23:26:15.725+05:00  INFO 17264 --- [testing-spring-lab] [1-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.089 s -- in Task API over real HTTP (RestTestClient, running server)
+2026-11-30T23:26:16.202+05:00  INFO 17264 --- [testing-spring-lab] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 2.0.5
+2026-11-30T23:26:16.403+05:00  INFO 17264 --- [testing-spring-lab] [           main] .t.d.DockerMachineClientProviderStrategy : docker-machine executable was not found on PATH ([C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin, C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin, C:\Windows\system32, C:\Windows, C:\Windows\System32\Wbem, C:\Windows\System32\WindowsPowerShell\v1.0\, C:\Windows\System32\OpenSSH\, C:\Users\ΐπησμ\Documents\δξκθ\δξμΰψκΰ\jdk-25.0.2\bin, C:\apache-maven-3.9.16\bin, C:\Program Files\Go\bin, C:\Program Files\WSL\, C:\Program Files\Git\cmd, C:\Program Files\nodejs\, C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR, C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common, C:\Program Files\Amazon\AWSCLIV2\, C:\Program Files\GitHub CLI\, C:\Users\ΐπησμ\AppData\Local\Microsoft\WindowsApps, C:\Users\ΐπησμ\AppData\Local\Programs\Microsoft VS Code\bin, C:\Users\ΐπησμ\AppData\Local\Programs\Antigravity\bin, C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.2\bin, C:\Users\ΐπησμ\go\bin, C:\Users\ΐπησμ\AppData\Local\Programs\DockerDesktop\resources\bin, C:\src\flutter\bin, C:\Users\ΐπησμ\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim, C:\Users\ΐπησμ\.local\bin, C:\Users\ΐπησμ\.local\bin, C:\Users\ΐπησμ\AppData\Roaming\npm, C:\Users\ΐπησμ\AppData\Local\Microsoft\WinGet\Packages\Rojo.Rojo_Microsoft.Winget.Source_8wekyb3d8bbwe])
+2026-11-30T23:26:16.404+05:00 ERROR 17264 --- [testing-spring-lab] [           main] o.t.d.DockerClientProviderStrategy       : Could not find a valid Docker environment. Please check configuration. Attempted configurations were:
+As no valid configuration was found, execution cannot continue.
+See https://java.testcontainers.org/on_failure.html for more details.
+[INFO] Running Task persistence with PostgreSQL (Testcontainers)
+[WARNING] Tests run: 2, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 0.001 s -- in Task persistence with PostgreSQL (Testcontainers)
+[INFO] Running TaskRepository persistence slice (@DataJpaTest)
+2026-11-30T23:26:16.410+05:00  INFO 17264 --- [testing-spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.testinglab.task.TaskRepositoryDataJpaTests]: TaskRepositoryDataJpaTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:26:16.466+05:00  INFO 17264 --- [testing-spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.testinglab.TestingSpringLabApplication for test class kz.iitu.testinglab.task.TaskRepositoryDataJpaTests
+2026-11-30T23:26:16.467+05:00  INFO 17264 --- [testing-spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.testinglab.task.TaskRepositoryDataJpaTests]: TaskRepositoryDataJpaTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:26:16.483+05:00  INFO 17264 --- [testing-spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.testinglab.TestingSpringLabApplication for test class kz.iitu.testinglab.task.TaskRepositoryDataJpaTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-11-30T23:26:16.520+05:00  INFO 17264 --- [testing-spring-lab] [           main] k.i.t.task.TaskRepositoryDataJpaTests    : Starting TaskRepositoryDataJpaTests using Java 25.0.2 with PID 17264 (started by ΐπησμ in C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\testing-spring-lab)
+2026-11-30T23:26:16.520+05:00  INFO 17264 --- [testing-spring-lab] [           main] k.i.t.task.TaskRepositoryDataJpaTests    : No active profile set, falling back to 1 default profile: "default"
+2026-11-30T23:26:16.645+05:00  INFO 17264 --- [testing-spring-lab] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-30T23:26:16.677+05:00  INFO 17264 --- [testing-spring-lab] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 26 ms. Found 1 JPA repository interface.
+2026-11-30T23:26:16.702+05:00  INFO 17264 --- [testing-spring-lab] [           main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2026-11-30T23:26:16.728+05:00  INFO 17264 --- [testing-spring-lab] [           main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:f15309a4-bbaf-4698-8f03-4515879f7993;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-11-30T23:26:16.751+05:00  INFO 17264 --- [testing-spring-lab] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-30T23:26:16.784+05:00  INFO 17264 --- [testing-spring-lab] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-30T23:26:16.788+05:00  INFO 17264 --- [testing-spring-lab] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:f15309a4-bbaf-4698-8f03-4515879f7993]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: F15309A4-BBAF-4698-8F03-4515879F7993/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-30T23:26:16.826+05:00  INFO 17264 --- [testing-spring-lab] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists tasks cascade 
+Hibernate: create table tasks (completed boolean not null, created_at timestamp(6) not null, id bigint generated by default as identity, title varchar(100) not null, primary key (id))
+2026-11-30T23:26:16.831+05:00  INFO 17264 --- [testing-spring-lab] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-30T23:26:16.871+05:00  INFO 17264 --- [testing-spring-lab] [           main] k.i.t.task.TaskRepositoryDataJpaTests    : Started TaskRepositoryDataJpaTests in 0.382 seconds (process running for 7.546)
+Hibernate: insert into tasks (completed,created_at,title,id) values (?,?,?,default)
+Hibernate: insert into tasks (completed,created_at,title,id) values (?,?,?,default)
+Hibernate: select t1_0.id,t1_0.completed,t1_0.created_at,t1_0.title from tasks t1_0 where t1_0.id=?
+Hibernate: update tasks set completed=?,title=? where id=?
+Hibernate: select t1_0.id,t1_0.completed,t1_0.created_at,t1_0.title from tasks t1_0 where t1_0.id=?
+Hibernate: insert into tasks (completed,created_at,title,id) values (?,?,?,default)
+Hibernate: insert into tasks (completed,created_at,title,id) values (?,?,?,default)
+Hibernate: insert into tasks (completed,created_at,title,id) values (?,?,?,default)
+Hibernate: select t1_0.id,t1_0.completed,t1_0.created_at,t1_0.title from tasks t1_0 order by t1_0.title offset ? rows fetch first ? rows only
+Hibernate: select count(t1_0.id) from tasks t1_0
+Hibernate: select t1_0.id,t1_0.completed,t1_0.created_at,t1_0.title from tasks t1_0 order by t1_0.title offset ? rows fetch first ? rows only
+Hibernate: select t1_0.id,t1_0.completed,t1_0.created_at,t1_0.title from tasks t1_0 order by t1_0.title offset ? rows fetch first ? rows only
+Hibernate: select count(t1_0.id) from tasks t1_0
+Hibernate: insert into tasks (completed,created_at,title,id) values (?,?,?,default)
+Hibernate: insert into tasks (completed,created_at,title,id) values (?,?,?,default)
+Hibernate: select t1_0.id,t1_0.completed,t1_0.created_at,t1_0.title from tasks t1_0 where t1_0.completed=? fetch first ? rows only
+Hibernate: select t1_0.id,t1_0.completed,t1_0.created_at,t1_0.title from tasks t1_0 where t1_0.completed=? fetch first ? rows only
+Hibernate: insert into tasks (completed,created_at,title,id) values (?,?,?,default)
+Hibernate: insert into tasks (completed,created_at,title,id) values (?,?,?,default)
+Hibernate: select t1_0.id,t1_0.completed,t1_0.created_at,t1_0.title from tasks t1_0 where t1_0.id=?
+Hibernate: select t1_0.id,t1_0.completed,t1_0.created_at,t1_0.title from tasks t1_0 where t1_0.id=?
+Hibernate: select t1_0.id,t1_0.completed,t1_0.created_at,t1_0.title from tasks t1_0
+Hibernate: insert into tasks (completed,created_at,title,id) values (?,?,?,default)
+Hibernate: insert into tasks (completed,created_at,title,id) values (?,?,?,default)
+Hibernate: insert into tasks (completed,created_at,title,id) values (?,?,?,default)
+Hibernate: select t1_0.id,t1_0.completed,t1_0.created_at,t1_0.title from tasks t1_0 where lower(t1_0.title) like lower(('%'||?||'%')) escape '' order by t1_0.created_at,t1_0.id
+Hibernate: select t1_0.id,t1_0.completed,t1_0.created_at,t1_0.title from tasks t1_0 where lower(t1_0.title) like lower(('%'||?||'%')) escape '' order by t1_0.created_at,t1_0.id
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.676 s -- in TaskRepository persistence slice (@DataJpaTest)
+[INFO] Running TaskService unit tests (JUnit 5 + Mockito)
+[INFO] Running create
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.191 s -- in create
+[INFO] Running delete
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in delete
+[INFO] Running search
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in search
+[INFO] Running list (pagination and sorting)
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 s -- in list (pagination and sorting)
+[INFO] Running updateCompleted
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in updateCompleted
+[INFO] Running findById
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in findById
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.295 s -- in TaskService unit tests (JUnit 5 + Mockito)
+[INFO] Running TaskController web slice (@WebMvcTest + MockMvc)
+2026-11-30T23:26:17.392+05:00  INFO 17264 --- [testing-spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.testinglab.web.TaskControllerWebMvcTests]: TaskControllerWebMvcTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:26:17.423+05:00  INFO 17264 --- [testing-spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.testinglab.TestingSpringLabApplication for test class kz.iitu.testinglab.web.TaskControllerWebMvcTests
+2026-11-30T23:26:17.424+05:00  INFO 17264 --- [testing-spring-lab] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.testinglab.web.TaskControllerWebMvcTests]: TaskControllerWebMvcTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-30T23:26:17.433+05:00  INFO 17264 --- [testing-spring-lab] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.testinglab.TestingSpringLabApplication for test class kz.iitu.testinglab.web.TaskControllerWebMvcTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-11-30T23:26:17.467+05:00  INFO 17264 --- [testing-spring-lab] [           main] k.i.t.web.TaskControllerWebMvcTests      : Starting TaskControllerWebMvcTests using Java 25.0.2 with PID 17264 (started by ΐπησμ in C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\testing-spring-lab)
+2026-11-30T23:26:17.467+05:00  INFO 17264 --- [testing-spring-lab] [           main] k.i.t.web.TaskControllerWebMvcTests      : No active profile set, falling back to 1 default profile: "default"
+2026-11-30T23:26:17.671+05:00  INFO 17264 --- [testing-spring-lab] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-30T23:26:17.671+05:00  INFO 17264 --- [testing-spring-lab] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-30T23:26:17.672+05:00  INFO 17264 --- [testing-spring-lab] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-30T23:26:17.685+05:00  INFO 17264 --- [testing-spring-lab] [           main] k.i.t.web.TaskControllerWebMvcTests      : Started TaskControllerWebMvcTests in 0.244 seconds (process running for 8.359)
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.505 s -- in TaskController web slice (@WebMvcTest + MockMvc)
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 51, Failures: 0, Errors: 0, Skipped: 2
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.14:restore-instrumented-classes (restore) @ testing-spring-lab ---
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ testing-spring-lab ---
+[INFO] Building jar: C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\testing-spring-lab\target\testing-spring-lab-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:4.1.1:repackage (repackage) @ testing-spring-lab ---
+[INFO] Replacing main artifact C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\testing-spring-lab\target\testing-spring-lab-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\testing-spring-lab\target\testing-spring-lab-0.0.1-SNAPSHOT.jar.original
+[INFO] 
+[INFO] --- jacoco:0.8.14:report (report) @ testing-spring-lab ---
+[INFO] Loading execution data file C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\testing-spring-lab\target\jacoco.exec
+[INFO] Analyzed bundle 'testing-spring-lab' with 12 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  15.374 s
+[INFO] Finished at: 2026-11-30T23:26:19+05:00
+[INFO] ------------------------------------------------------------------------

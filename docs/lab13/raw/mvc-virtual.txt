@@ -1,0 +1,44 @@
+Summary:
+  Success rate:	100.00%
+  Total:	6094.4172 ms
+  Slowest:	325.1621 ms
+  Fastest:	300.4994 ms
+  Average:	304.1882 ms
+  Requests/sec:	328.1692
+
+  Total data:	186.20 KiB
+  Size/request:	95 B
+  Size/sec:	30.55 KiB
+
+Response time histogram:
+  300.499 ms [1]   |
+  302.966 ms [962] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  305.432 ms [699] |■■■■■■■■■■■■■■■■■■■■■■■
+  307.898 ms [143] |■■■■
+  310.364 ms [36]  |■
+  312.831 ms [62]  |■■
+  315.297 ms [24]  |
+  317.763 ms [19]  |
+  320.230 ms [20]  |
+  322.696 ms [19]  |
+  325.162 ms [15]  |
+
+Response time distribution:
+  10.00% in 301.5149 ms
+  25.00% in 302.2635 ms
+  50.00% in 303.0146 ms
+  75.00% in 304.1755 ms
+  90.00% in 307.7201 ms
+  95.00% in 312.1926 ms
+  99.00% in 322.0936 ms
+  99.90% in 324.9379 ms
+  99.99% in 325.1621 ms
+
+
+Details (average, fastest, slowest):
+  DNS+dialup:	3.1988 ms, 0.4731 ms, 10.8589 ms
+  DNS-lookup:	0.0057 ms, 0.0018 ms, 0.1072 ms
+  First byte:	304.1879 ms, 300.4992 ms, 325.1618 ms
+
+Status code distribution:
+  [200] 2000 responses

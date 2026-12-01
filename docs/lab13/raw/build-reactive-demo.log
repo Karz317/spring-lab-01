@@ -1,0 +1,75 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< kz.iitu:reactive-demo >------------------------
+[INFO] Building reactive-demo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ reactive-demo ---
+[INFO] Deleting C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\reactive-demo\target
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ reactive-demo ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ reactive-demo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 2 source files with javac [debug parameters release 21] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ reactive-demo ---
+[INFO] skip non existing resourceDirectory C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\reactive-demo\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ reactive-demo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 21] to target\test-classes
+[WARNING] /C:/Users/ΐπησμ/Documents/Codex/2026-11-10/new-chat/work/spring-lab-01/reactive-demo/src/test/java/kz/iitu/reactivedemo/SlowReactiveControllerTests.java:[35,51] <T>value(org.hamcrest.Matcher<? super T>) in org.springframework.test.web.reactive.server.JsonPathAssertions has been deprecated and marked for removal
+[WARNING] /C:/Users/ΐπησμ/Documents/Codex/2026-11-10/new-chat/work/spring-lab-01/reactive-demo/src/test/java/kz/iitu/reactivedemo/SlowReactiveControllerTests.java:[42,51] <T>value(org.hamcrest.Matcher<? super T>) in org.springframework.test.web.reactive.server.JsonPathAssertions has been deprecated and marked for removal
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ reactive-demo ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running kz.iitu.reactivedemo.SlowReactiveControllerTests
+23:25:57.148 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [kz.iitu.reactivedemo.SlowReactiveControllerTests]: SlowReactiveControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+23:25:57.276 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration kz.iitu.reactivedemo.ReactiveDemoApplication for test class kz.iitu.reactivedemo.SlowReactiveControllerTests
+23:25:57.375 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [kz.iitu.reactivedemo.SlowReactiveControllerTests]: SlowReactiveControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+23:25:57.377 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration kz.iitu.reactivedemo.ReactiveDemoApplication for test class kz.iitu.reactivedemo.SlowReactiveControllerTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-11-30T23:25:57.708+05:00  INFO 11316 --- [           main] k.i.r.SlowReactiveControllerTests        : Starting SlowReactiveControllerTests using Java 25.0.2 with PID 11316 (started by ΐπησμ in C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\reactive-demo)
+2026-11-30T23:25:57.711+05:00  INFO 11316 --- [           main] k.i.r.SlowReactiveControllerTests        : No active profile set, falling back to 1 default profile: "default"
+2026-11-30T23:25:58.898+05:00  INFO 11316 --- [           main] o.s.boot.reactor.netty.NettyWebServer    : Netty started on port 60725 (http)
+2026-11-30T23:25:58.902+05:00  INFO 11316 --- [           main] k.i.r.SlowReactiveControllerTests        : Started SlowReactiveControllerTests in 1.477 seconds (process running for 2.544)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Error opening zip file or JAR manifest missing: C:\Users\ΐπησμ\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.11\byte-buddy-agent-1.18.11.jar
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Error opening zip file or JAR manifest missing: C:\Users\ΐπησμ\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.11\byte-buddy-agent-1.18.11.jar
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.766 s -- in kz.iitu.reactivedemo.SlowReactiveControllerTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ reactive-demo ---
+[INFO] Building jar: C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\reactive-demo\target\reactive-demo-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:4.1.1:repackage (repackage) @ reactive-demo ---
+[INFO] Replacing main artifact C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\reactive-demo\target\reactive-demo-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\ΐπησμ\Documents\Codex\2026-11-10\new-chat\work\spring-lab-01\reactive-demo\target\reactive-demo-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.910 s
+[INFO] Finished at: 2026-11-30T23:26:02+05:00
+[INFO] ------------------------------------------------------------------------

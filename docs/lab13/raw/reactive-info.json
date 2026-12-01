@@ -1,0 +1,1 @@
+{"reactorNettyIoWorkerCount":"default = max(availableProcessors, 4) = 12","availableProcessors":12,"boundedElasticQueueCap":100000,"boundedElasticThreadCap":120}

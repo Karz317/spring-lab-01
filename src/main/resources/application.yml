@@ -1,0 +1,72 @@
+spring:
+  application:
+    name: spring-lab
+  datasource:
+    url: "${SPRINGLAB_DB_URL:jdbc:postgresql://127.0.0.1:5432/springlab}"
+    username: "${SPRINGLAB_DB_USER:springlab}"
+    password: "${SPRINGLAB_DB_PASSWORD:}"
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  messages:
+    encoding: UTF-8
+    fallback-to-system-locale: false
+  # lab13: Redis cache (variant 12). Start Redis with: docker compose up -d redis
+  cache:
+    type: redis
+    cache-names: shelves
+    redis:
+      time-to-live: 10m
+  data:
+    redis:
+      host: "${SPRINGLAB_REDIS_HOST:127.0.0.1}"
+      port: 6379
+      repositories:
+        enabled: false
+  # lab13: @Async executor and @Scheduled threads
+  task:
+    execution:
+      thread-name-prefix: async-
+      pool:
+        core-size: 4
+        max-size: 8
+        queue-capacity: 50
+    scheduling:
+      thread-name-prefix: sched-
+  devtools:
+    restart:
+      # cached values are JDK-serialised; the devtools restart class loader would make
+      # them unreadable (ClassCastException) after deserialisation
+      enabled: false
+
+server:
+  address: 127.0.0.1
+  port: 8080
+
+app:
+  owner: Arzum Kassymzhanov
+  group: IT1-2404IS
+
+  mail:
+    from: no-reply@iitu.kz
+    retry-count: 3
+    timeout: 5s
+    enabled: true
+
+  # lab13: variant 12 jobs
+  stock-alert:
+    delay: 2s
+  stats:
+    cron: "0 50 23 * * *"
+    zone: Asia/Almaty
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, caches
+
+logging:
+  level:
+    kz.iitu: INFO
